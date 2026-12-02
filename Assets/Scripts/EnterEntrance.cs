@@ -18,9 +18,10 @@ public class EnterEntrance : MonoBehaviour
     }
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.CompareTag("Player"))
-        {
             // Go to next floor
+            Debug.Log("On door");
+        if (other.gameObject.CompareTag("Player"))
+        {
             if (lockManager != null)
             {
                 bool allLocksUnlocked = lockManager.CheckLocks();
