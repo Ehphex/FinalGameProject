@@ -22963,6 +22963,10 @@ PrefabInstance:
       propertyPath: movementSpeed
       value: 100
       objectReference: {fileID: 0}
+    - target: {fileID: 1970404885381989602, guid: 92780c305bef1b34c9d48c591f8c0801, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -141388290, guid: 08e557c8656174dfab8b334a59450c1b, type: 3}
     - target: {fileID: 5851298736945721496, guid: 92780c305bef1b34c9d48c591f8c0801, type: 3}
       propertyPath: m_Size.x
       value: 0.23816293
