@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b568a057c2ee0d645b79b2c97f0ddafa, type: 3}
+  m_Name: Sword
+  m_EditorClassIdentifier: Assembly-CSharp::Inventory.Model.Equiippa
+  <IsStackable>k__BackingField: 0
+  <MaxStackSize>k__BackingField: 1
+  <Name>k__BackingField: Sword
+  <Description>k__BackingField: Cuts things
+  <ItemImage>k__BackingField: {fileID: 607461740, guid: dce804fd6859c7d40ab2149fb8463da3, type: 3}
+  <DefaultParametersList>k__BackingField:
+  - itemParameter: {fileID: 11400000, guid: 08945556f91285b4bb5cc3ecf0aee4c5, type: 2}
+    value: 10
+  strength: 10
+  <actionSFX>k__BackingField: {fileID: 8300000, guid: 95c3a1f60336dde448657fd9aa53333d, type: 3}

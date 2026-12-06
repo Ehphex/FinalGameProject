@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 5851298736945721496}
   - component: {fileID: 8903698099264210427}
   - component: {fileID: 1685034089149108311}
+  - component: {fileID: 289251016904209843}
   m_Layer: 7
   m_Name: Player
   m_TagString: Player
@@ -182,3 +183,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   spawnPoint: {fileID: 0}
   movementSpeed: 40
+  canMove: 1
+--- !u!114 &289251016904209843
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6238802216583597907}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b92649541f4c6a4c98cb937fcedf9ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InventoryController
+  inventoryUI: {fileID: -4903317885423316884, guid: 61117279d5e8c294c8a6557955992d12, type: 3}
+  inventorySize: 10

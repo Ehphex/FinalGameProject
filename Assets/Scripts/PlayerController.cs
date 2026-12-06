@@ -6,6 +6,8 @@ public class PlayerController : MonoBehaviour
     [SerializeField] GameObject spawnPoint;
     public float movementSpeed = 5f;
 
+    public bool canMove = true;
+
     private Rigidbody2D rb; 
 
 
@@ -18,7 +20,7 @@ public class PlayerController : MonoBehaviour
     // Update is called once per frame
     void FixedUpdate()
     {
-        // Get input from the player for horizontal and vertical movement
+        // Get input from the player for horizontal and vertical movement 
         float moveX = Input.GetAxis("Horizontal");
         float moveY = Input.GetAxis("Vertical");
         float sprintMultiplier = Input.GetKey(KeyCode.LeftShift) ? 2f : 1f; // Sprint multiplier when Left Shift is held down
@@ -27,7 +29,6 @@ public class PlayerController : MonoBehaviour
         moveInput.Normalize();
         Vector2 moveVelocity = moveInput * movementSpeed * Time.fixedDeltaTime * sprintMultiplier;
         rb.linearVelocity = moveVelocity;
-
     }
 
     private void OnTriggerEnter2D(Collider2D other)
