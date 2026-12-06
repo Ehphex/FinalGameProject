@@ -8,11 +8,12 @@ public class EnterEntrance : MonoBehaviour
     [SerializeField] GameObject enemy;
 
     void Update()
-    {   
+    {
+        
         bool unlocked = lockManager.CheckLocks();
         if (unlocked)
         {
-            Debug.Log("Unlocked");
+            //Debug.Log("Unlocked");
             enemy.SetActive(true);
         }
     }
@@ -24,7 +25,7 @@ public class EnterEntrance : MonoBehaviour
             if (lockManager != null)
             {
                 bool allLocksUnlocked = lockManager.CheckLocks();
-                Debug.Log("Locks checked: " + allLocksUnlocked);
+                //Debug.Log("Locks checked: " + allLocksUnlocked);
                 if (allLocksUnlocked)
                 {
                     SceneController.Instance.getNextFloor();
@@ -35,9 +36,6 @@ public class EnterEntrance : MonoBehaviour
             {
                 SceneController.Instance.getNextFloor();
             }
-
-
-
 
         }
     }

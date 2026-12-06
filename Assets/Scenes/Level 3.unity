@@ -18498,7 +18498,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5c7cc790e051c064686e22db0d192ed9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FollowPlayer
-  speed: 1.5
+  speed: 10
   player: {fileID: 1742721339}
   isCollected: 0
 --- !u!61 &733455447

@@ -1,4 +1,5 @@
 using System;
+using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using Yarn.Unity;
@@ -8,7 +9,7 @@ public class TalktoNPC : MonoBehaviour
     [SerializeField] GameObject marker;
 
     [SerializeField] GameObject npc;
-
+    
     [SerializeField] private DialogueRunner dialogueRunner;
     private bool canTalk = false;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -57,10 +58,8 @@ public class TalktoNPC : MonoBehaviour
 
             if(myTag == "guard3")
             {
-                Debug.Log("Talking to guard3");
                 dialogueRunner.StartDialogue("guard3");
             }
-  
         }
     }
 
@@ -74,7 +73,11 @@ public class TalktoNPC : MonoBehaviour
 
         }
 
-        else
+    }
+
+    private void OnTriggerExit2D(Collider2D other)
+    {
+        if (other.CompareTag("Player"))
         {
             marker.SetActive(false);
             canTalk = false;
