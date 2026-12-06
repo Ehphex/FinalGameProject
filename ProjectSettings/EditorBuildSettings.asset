@@ -6,61 +6,178 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/All Encounters/Intro Encounter.unity
+    path: Assets/Scenes/Main Menu.unity
+    guid: f111f30cb8d5944e7845586ecfa42bad
+  - enabled: 1
+    path: Assets/Scenes/Level Ehphex/All Encounters Ehphex/Intro Encounter E.unity
     guid: 97aa790fa16a64e0cad76b115212e960
   - enabled: 1
-    path: Assets/Scenes/All Encounters/Encounter 1.unity
+    path: Assets/Scenes/Level Ehphex/All Encounters Ehphex/Encounter 1 E.unity
     guid: c407910e6a65b4a0cae1426afb9fc477
   - enabled: 1
-    path: Assets/Scenes/All Encounters/Encounter 2.unity
+    path: Assets/Scenes/Level Ehphex/All Encounters Ehphex/Encounter 2 E.unity
     guid: e6fc860c16b4342548ca420d70f743ef
   - enabled: 1
-    path: Assets/Scenes/All Encounters/Encounter 3.unity
+    path: Assets/Scenes/Level Ehphex/All Encounters Ehphex/Encounter 3 E.unity
     guid: 2be511bcab2444367958c6af120aa610
   - enabled: 1
-    path: Assets/Scenes/All Encounters/Encounter 4.unity
+    path: Assets/Scenes/Level Ehphex/All Encounters Ehphex/Encounter 4 E.unity
     guid: dc7be241feaff40c6a05813e52982c7f
   - enabled: 0
     path: Assets/Scenes/Encounter 2.unity
     guid: 7f2353840a1ea4cce998452247fb136a
   - enabled: 1
-    path: Assets/Scenes/Entrance.unity
+    path: Assets/Scenes/Level Ehphex/Entrance.unity
     guid: 99c9720ab356a0642a771bea13969a05
   - enabled: 1
-    path: Assets/Scenes/Level 1.unity
+    path: Assets/Scenes/Level Ehphex/Level 1.unity
     guid: 7dfe9be1b88b1d0438addc86fb345df3
   - enabled: 1
-    path: Assets/Scenes/Level 2.unity
+    path: Assets/Scenes/Level Ehphex/Level 2.unity
     guid: df61f36a6a4ced140adb235a773066cf
   - enabled: 1
-    path: Assets/Scenes/Level 3.unity
+    path: Assets/Scenes/Level Ehphex/Level 3.unity
     guid: 168b0b83e1438a4459371c2d78e5484d
   - enabled: 1
-    path: Assets/Scenes/Level 4.unity
+    path: Assets/Scenes/Level Ehphex/Level 4.unity
     guid: a11bd375d17a3194990cb05bed8979e7
   - enabled: 1
-    path: Assets/Scenes/Random Encounter/Level 1 - 2 enemies/Encounter 9.unity
+    path: Assets/Scenes/Level Ehphex/Random Encounter Ehphex/Level 1 - 2 enemies/Encounter
+      9 E.unity
     guid: 3bf217670c3d94ea083cb2ea90cde651
   - enabled: 1
-    path: Assets/Scenes/Random Encounter/Level 1 - 2 enemies/Encounter 10.unity
+    path: Assets/Scenes/Level Ehphex/Random Encounter Ehphex/Level 1 - 2 enemies/Encounter
+      10 E.unity
     guid: e1b643464f1f84f3195b938c02a4c25a
   - enabled: 1
-    path: Assets/Scenes/Random Encounter/Level 1 - 2 enemies/Encounter 11.unity
+    path: Assets/Scenes/Level Ehphex/Random Encounter Ehphex/Level 1 - 2 enemies/Encounter
+      11 E.unity
     guid: 9cab5981f3550407d94b747420c4a372
   - enabled: 1
-    path: Assets/Scenes/Random Encounter/Level 1 - 2 enemies/Encounter 12.unity
+    path: Assets/Scenes/Level Ehphex/Random Encounter Ehphex/Level 1 - 2 enemies/Encounter
+      12 E.unity
     guid: c87163b76ddbd44beb27b1472088339b
   - enabled: 1
-    path: Assets/Scenes/Random Encounter/Level 3 - 4 eneimes/Encounter 13.unity
+    path: Assets/Scenes/Level Ehphex/Random Encounter Ehphex/Level 3 - 4 eneimes/Encounter
+      13 E.unity
     guid: bc8e33a305d1641f0ae71198cad6b72c
   - enabled: 1
-    path: Assets/Scenes/Random Encounter/Level 3 - 4 eneimes/Encounter 14.unity
+    path: Assets/Scenes/Level Ehphex/Random Encounter Ehphex/Level 3 - 4 eneimes/Encounter
+      14 E.unity
     guid: 53805e2a632704a09b00ae897299d37a
   - enabled: 1
-    path: Assets/Scenes/Random Encounter/Level 3 - 4 eneimes/Encounter 15.unity
+    path: Assets/Scenes/Level Ehphex/Random Encounter Ehphex/Level 3 - 4 eneimes/Encounter
+      15 E.unity
     guid: 4884f5e3732964851b8b97b39781f86d
   - enabled: 1
-    path: Assets/Scenes/Random Encounter/Level 3 - 4 eneimes/Encounter 16.unity
+    path: Assets/Scenes/Level Ehphex/Random Encounter Ehphex/Level 3 - 4 eneimes/Encounter
+      16 E.unity
     guid: 280b07517e357440dbcea3f298d36724
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/Entrance Q.unity
+    guid: c61a8a2bf1f954643851285c4669397d
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/Level 1 Q.unity
+    guid: bb857ed5d46ea40ddaaf2d6948c11b7d
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/Level 2 Q.unity
+    guid: 0f3700f62e6834396be37163f3f6ebda
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/Level 3 Q.unity
+    guid: e1657cf4a77a141f5abd67b7b73a1068
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/Level 4 Q.unity
+    guid: c64ce8939e0974f94a7a2f4d45401f64
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/All Encounters Quentin/Intro Encounter Q.unity
+    guid: 3637a70e9e58f4513b4f23488f4af2d1
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/All Encounters Quentin/Encounter 1.unity
+    guid: 5ae130e4ac1ee447999b6f8d0e5ed310
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/All Encounters Quentin/Encounter 2.unity
+    guid: a3f60ecae32744796bf67235011c187c
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/All Encounters Quentin/Encounter 3.unity
+    guid: 260ac11b06268447cbdbd3df969eda13
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/All Encounters Quentin/Encounter 4.unity
+    guid: a1ff2cad4d03e478787a73326cebad6d
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/All Encounters Quentin/Encounter 5.unity
+    guid: f5bdf9d586ad240d696deec5ea42bead
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/All Encounters Quentin/Encounter 6.unity
+    guid: 2628753a812584b499baf53d1d0d4a98
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/All Encounters Quentin/Encounter 7.unity
+    guid: ae4c9b0921d8d42a296b1ae44f5156a2
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/All Encounters Quentin/Encounter 8.unity
+    guid: c67600b9dd33f45a49e1d10a7980cf17
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/Random Encounter Quentin/Level 1 - 2 enemies/Encounter
+      9.unity
+    guid: 4b5b70db92afa4875aabbf6c00b005f9
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/Random Encounter Quentin/Level 1 - 2 enemies/Encounter
+      10.unity
+    guid: c2183593760cb4c7b998db1f0a5eb40a
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/Random Encounter Quentin/Level 1 - 2 enemies/Encounter
+      11.unity
+    guid: bf30ccf4d7ecf471b953d1e4fb6c87fe
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/Random Encounter Quentin/Level 1 - 2 enemies/Encounter
+      12.unity
+    guid: 4a0af5d0493da4ccaa0cb2b5047588b7
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/Random Encounter Quentin/Level 3 - 4 eneimes/Encounter
+      13.unity
+    guid: 9fc63057fcaf34013a7bfd510181cb29
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/Random Encounter Quentin/Level 3 - 4 eneimes/Encounter
+      14.unity
+    guid: f0fefc574fcdd4226a4c238f6664e61b
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/Random Encounter Quentin/Level 3 - 4 eneimes/Encounter
+      15.unity
+    guid: 8e5e69870da0e4886899790348ff9f65
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/Random Encounter Quentin/Level 3 - 4 eneimes/Encounter
+      16.unity
+    guid: 7eb9734466ba74db28e48e42666867ad
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/Random Encounter Quentin/Level 5 - 6 enemies/Encounter
+      17.unity
+    guid: 496a0ef53264a47669848bc83be3d807
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/Random Encounter Quentin/Level 5 - 6 enemies/Encounter
+      18.unity
+    guid: b68e6206612214f0b8c812db3d00f2c6
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/Random Encounter Quentin/Level 5 - 6 enemies/Encounter
+      19.unity
+    guid: ed169957cfc384429bfe9a42453e324b
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/Random Encounter Quentin/Level 5 - 6 enemies/Encounter
+      20.unity
+    guid: adfffce9ea2b44759b8914d1179f3f2a
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/Random Encounter Quentin/Level 7 - 8 enemies/Encounter
+      21.unity
+    guid: 4a63eb167b3ee4678ac6800d92f44f6b
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/Random Encounter Quentin/Level 7 - 8 enemies/Encounter
+      22.unity
+    guid: 0c5722acda16246bb8ec99005abeaaed
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/Random Encounter Quentin/Level 7 - 8 enemies/Encounter
+      23.unity
+    guid: 42c38b87826404d2f89e55be6e4191db
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/Random Encounter Quentin/Level 7 - 8 enemies/Encounter
+      24.unity
+    guid: 26886431a5ef9468dad2ac2fef5adfa8
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
