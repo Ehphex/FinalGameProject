@@ -9,6 +9,17 @@ public class AttackScript : MonoBehaviour
         Ranged
     }
 
+    [Header("Equipment Bonus")]
+    [SerializeField] private int bonusDamage = 0;
+
+    public int BonusDamage => bonusDamage;
+
+    public void SetBonusDamage(int amount)
+    {
+        bonusDamage = Mathf.Max(0, amount);
+    }
+
+
     [Header("Combat Setup")]
     [SerializeField] private bool isPlayer = true;
     [SerializeField] private int maxMeleeHealth = 100;
@@ -68,8 +79,8 @@ public class AttackScript : MonoBehaviour
         {
             return;
         }
-
-        enemyTarget.TakeDamage(AttackType.Melee, meleeDamage, this);
+        int totalDamage = meleeDamage + (isPlayer ? bonusDamage : 0);
+        enemyTarget.TakeDamage(AttackType.Melee, totalDamage, this);
         Debug.Log(gameObject.name + " uses Melee attack for " + meleeDamage + " damage.");
     }
 
@@ -80,7 +91,8 @@ public class AttackScript : MonoBehaviour
             return;
         }
 
-        enemyTarget.TakeDamage(AttackType.Ranged, rangeDamage, this);
+        int totalDamage = meleeDamage + (isPlayer ? bonusDamage : 0);
+        enemyTarget.TakeDamage(AttackType.Ranged, totalDamage, this);
         Debug.Log(gameObject.name + " uses Range attack for " + rangeDamage + " damage.");
     }
 
