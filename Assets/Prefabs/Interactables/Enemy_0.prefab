@@ -80,7 +80,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 195094355
-  m_SortingLayer: 2
+  m_SortingLayer: 3
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 1782144520380566626, guid: 51f128c02fa12d24eacb00ddd9a419fa, type: 3}
@@ -161,4 +161,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4c3ed7aa55903854a8a39866f17fadc2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnterEncounter
-  isTouching: 0
+  bossNumber: 0
