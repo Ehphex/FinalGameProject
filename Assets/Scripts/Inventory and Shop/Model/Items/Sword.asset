@@ -20,5 +20,5 @@ MonoBehaviour:
   <DefaultParametersList>k__BackingField:
   - itemParameter: {fileID: 11400000, guid: 08945556f91285b4bb5cc3ecf0aee4c5, type: 2}
     value: 10
-  strength: 10
+  strength: 2
   <actionSFX>k__BackingField: {fileID: 8300000, guid: 95c3a1f60336dde448657fd9aa53333d, type: 3}
