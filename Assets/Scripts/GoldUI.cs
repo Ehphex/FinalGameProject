@@ -1,7 +1,5 @@
 using UnityEngine;
-
 using TMPro;
-using UnityEngine;
 using Version2;
 
 public class GoldUI : MonoBehaviour

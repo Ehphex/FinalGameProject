@@ -129,6 +129,12 @@ EditorBuildSettings:
     path: Assets/Scenes/Level Ehphex/Random Encounter Ehphex/Level 7 - 8 enemies/Encounter
       24 E.unity
     guid: 57a4a73487e544f00b1d0c636755a701
+  - enabled: 1
+    path: Assets/Scenes/Information.unity
+    guid: d0e8582a89991ae44b2d5b596315c310
+  - enabled: 1
+    path: Assets/Scenes/Ending.unity
+    guid: 253be4c79292ff542b15351eaf2aa34a
   - enabled: 0
     path: Assets/Scenes/Level Quentin/Entrance Q.unity
     guid: c61a8a2bf1f954643851285c4669397d
@@ -179,6 +185,10 @@ EditorBuildSettings:
     path: Assets/Scenes/Level Quentin/Random Encounter Quentin/Level 1 - 2 enemies/Encounter
       10.unity
     guid: c2183593760cb4c7b998db1f0a5eb40a
+  - enabled: 0
+    path: Assets/Scenes/Level Quentin/Random Encounter Quentin/Level 7 - 8 enemies/Encounter
+      24.unity
+    guid: 26886431a5ef9468dad2ac2fef5adfa8
   - enabled: 0
     path: Assets/Scenes/Level Quentin/Random Encounter Quentin/Level 1 - 2 enemies/Encounter
       11.unity
@@ -231,9 +241,5 @@ EditorBuildSettings:
     path: Assets/Scenes/Level Quentin/Random Encounter Quentin/Level 7 - 8 enemies/Encounter
       23.unity
     guid: 42c38b87826404d2f89e55be6e4191db
-  - enabled: 0
-    path: Assets/Scenes/Level Quentin/Random Encounter Quentin/Level 7 - 8 enemies/Encounter
-      24.unity
-    guid: 26886431a5ef9468dad2ac2fef5adfa8
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

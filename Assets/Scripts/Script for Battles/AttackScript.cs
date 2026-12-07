@@ -191,15 +191,9 @@ public class AttackScript : MonoBehaviour
         }
 
         int totalDamage = meleeDamage + (isPlayer ? bonusDamage : 0);
-<<<<<<< Updated upstream
         enemyTarget.TakeDamage(AttackType.Melee, totalDamage, this);
         Debug.Log(gameObject.name + " uses Melee attack for " + totalDamage +
         " damage (base " + meleeDamage + " + bonus " + (isPlayer ? bonusDamage : 0) + ").");
-=======
-
-        enemyTarget.TakeDamage(AttackType.Melee, totalDamage, this);
-        Debug.Log(gameObject.name + " uses Melee attack for " + totalDamage + " damage.");
->>>>>>> Stashed changes
     }
 
     public void UseRangedAttack()
@@ -209,17 +203,10 @@ public class AttackScript : MonoBehaviour
             return;
         }
 
-<<<<<<< Updated upstream
         int totalDamage = rangeDamage + (isPlayer ? bonusDamage : 0);
         enemyTarget.TakeDamage(AttackType.Ranged, totalDamage, this);
         Debug.Log(gameObject.name + " uses Range attack for " + totalDamage +
         " damage (base " + rangeDamage + " + bonus " + (isPlayer ? bonusDamage : 0) + ").");
-=======
-        int totalDamage = meleeDamage + (isPlayer ? bonusDamage : 0);
-
-        enemyTarget.TakeDamage(AttackType.Ranged, rangeDamage, this);
-        Debug.Log(gameObject.name + " uses Range attack for " + totalDamage + " damage.");
->>>>>>> Stashed changes
     }
 
     public void Guard()
