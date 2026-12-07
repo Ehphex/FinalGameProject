@@ -135,10 +135,10 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2443706551908206747}
-  - {fileID: 5916102197058417940}
-  - {fileID: 5081149128997526826}
   - {fileID: 640993393282270934}
   - {fileID: 8916060634588746433}
+  - {fileID: 5916102197058417940}
+  - {fileID: 5081149128997526826}
   - {fileID: 6021624990385031101}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}

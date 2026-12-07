@@ -51,10 +51,12 @@ title: Tutorial
 ???: How about it?
 -> It wouldn't hurt
     ???: Great! There's a dummy on the first floor of the ruins to test your skills.
+    ???: You already know how to talk, press "enter" next to any character to speak to them!
+    ???: "Spacebar" will continue the conversation and press enter again when an option pops up.
     ???: Remember press "shift" to sprint.
     ???: Press "I" to open and close your inventory.
-    ???: "Left CLick" to select.
-    ???: And "Right CLick" to equip/consume item. Or drop it if its not your fancy.
+    ???: "Left Click" to select.
+    ???: And "Right Click" to equip/consume item. Or drop it if its not your fancy.
     Maxey: The name's Maxey by the way.
 -> I think I'll be okay.
     ???: Don't say I didn't warn you.
