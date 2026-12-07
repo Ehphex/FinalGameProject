@@ -3362,6 +3362,7 @@ GameObject:
   - component: {fileID: 1888851524}
   - component: {fileID: 1888851523}
   - component: {fileID: 1888851525}
+  - component: {fileID: 1888851526}
   m_Layer: 0
   m_Name: Bogeyman E1
   m_TagString: Untagged
@@ -3414,8 +3415,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: -445328867
+  m_SortingLayer: 1
   m_SortingOrder: 30
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1753458778, guid: 9d4f54cf74c5e4b40b933270b878683a, type: 3}
@@ -3453,13 +3454,35 @@ Animation:
   m_GameObject: {fileID: 1888851522}
   m_Enabled: 1
   serializedVersion: 4
-  m_Animation: {fileID: 0}
+  m_Animation: {fileID: 7400000, guid: 478a4c2701f3b4cb9b4724e3bd261854, type: 2}
   m_Animations: []
   m_WrapMode: 0
   m_PlayAutomatically: 1
   m_AnimatePhysics: 0
   m_UpdateMode: 0
   m_CullingType: 0
+--- !u!95 &1888851526
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1888851522}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: e1216d7a88433415c8d2ca5f55881264, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1955287161
 GameObject:
   m_ObjectHideFlags: 0

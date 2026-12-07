@@ -542,8 +542,8 @@ MonoBehaviour:
   maxMeleeHealth: 500
   maxRangeHealth: 500
   meleeDamage: 80
-  rangeDamage: 20
-  guardReduction: 0.9
+  rangeDamage: 60
+  guardReduction: 0.7
   enemyTarget: {fileID: 517408871}
   meleeHealthSlider: {fileID: 1661078213}
   rangeHealthSlider: {fileID: 454390014}

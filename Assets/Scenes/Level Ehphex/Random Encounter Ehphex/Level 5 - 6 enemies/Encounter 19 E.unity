@@ -3361,6 +3361,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1888851524}
   - component: {fileID: 1888851523}
+  - component: {fileID: 1888851525}
   m_Layer: 0
   m_Name: Bogeyman E1
   m_TagString: Untagged
@@ -3413,8 +3414,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: -445328867
+  m_SortingLayer: 1
   m_SortingOrder: 40
   m_MaskInteraction: 0
   m_Sprite: {fileID: 1762471096, guid: 94cb046e57f0243cba4e921933d82185, type: 3}
@@ -3443,6 +3444,28 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!95 &1888851525
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1888851522}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: b0dc82f86b8df43ce819d899960d858e, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1955287161
 GameObject:
   m_ObjectHideFlags: 0
