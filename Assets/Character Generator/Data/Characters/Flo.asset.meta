@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b7b9c4b12028482d8c5c1e6b58396698
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Data/Characters/Flo.asset
+  uploadId: 1068282

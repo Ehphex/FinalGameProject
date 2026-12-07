@@ -1,0 +1,8 @@
+## Third-Party Notices
+
+This file lists the third-party assets used in this package and their respective licenses.
+
+**1. Personagem 2D Top-Down**
+
+* Link: https://viexgamer.itch.io/personagem-2d-top-down
+* License: Creative Commons Zero v1.0 Universal (CC0 1.0)

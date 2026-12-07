@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e73e2c2fbacd4f81ba76e4e548a14e84
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Data/Characters/Lily.asset
+  uploadId: 1068282

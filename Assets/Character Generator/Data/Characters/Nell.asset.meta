@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: dda9767ba8c24c9c86fe52af26c335db
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Data/Characters/Nell.asset
+  uploadId: 1068282

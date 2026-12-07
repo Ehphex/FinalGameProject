@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d03393b148c886641b8a716eaf88146d
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Scenes/CharacterControllerDemo.unity
+  uploadId: 1068282

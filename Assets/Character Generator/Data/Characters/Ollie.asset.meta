@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 29ea8f058695422da7a7b6945970c210
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Data/Characters/Ollie.asset
+  uploadId: 1068282

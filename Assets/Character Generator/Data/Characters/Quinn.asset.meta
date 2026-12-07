@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c7bbb8ae75bd49d5bc0fd7ad68d93f4c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Data/Characters/Quinn.asset
+  uploadId: 1068282

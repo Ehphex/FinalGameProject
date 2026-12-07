@@ -189,7 +189,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   spawnObjectName: PlayerSpawn
-  movementSpeed: 100
+  minDungeonBuildIndex: 11
+  maxDungeonBuildIndex: 18
+  shopController: {fileID: 0}
+  dialogueRunner: {fileID: 0}
+  hazardDamage: 5
+  playerHealth: {fileID: 0}
+  movementSpeed: 2
   canMove: 1
 --- !u!114 &289251016904209843
 MonoBehaviour:

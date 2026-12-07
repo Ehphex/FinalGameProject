@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a4da301e8d52494090bbe40bdb9f5f13
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Data/Characters/Lena 2.asset
+  uploadId: 1068282

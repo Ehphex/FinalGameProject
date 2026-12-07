@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 41986fbc0209edb48b3e09149c0db569
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Code/Utils/BoxGroup/BoxFoldoutInspector.cs
+  uploadId: 1068282

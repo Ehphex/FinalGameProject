@@ -1,0 +1,430 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd940fc58ebe9cc48b91cc6ecd467d25, type: 3}
+  m_Name: CharacterGenerationProfile
+  m_EditorClassIdentifier: CharacterGenerator::CharacterGenerator.CharacterGenerationProfile
+  minDifference: 0.45
+  maxAttempts: 200
+  partDifference:
+  - slot: 0
+    weight: 0.4
+  - slot: 1
+    weight: 0.35
+  - slot: 3
+    weight: 0.3
+  - slot: 4
+    weight: 0.2
+  - slot: 2
+    weight: 0.1
+  colorDifference:
+  - region: 4
+    weight: 0.7
+    onlyIfBothHavePart: 0
+    partSlot: 0
+  - region: 5
+    weight: 0.8
+    onlyIfBothHavePart: 0
+    partSlot: 0
+  - region: 7
+    weight: 0.4
+    onlyIfBothHavePart: 0
+    partSlot: 0
+  - region: 2
+    weight: 0.6
+    onlyIfBothHavePart: 0
+    partSlot: 0
+  - region: 9
+    weight: 0.5
+    onlyIfBothHavePart: 1
+    partSlot: 0
+  showHiddenHairChance: 0.7
+  rules: []
+  autoHarmonies: 010000000200000003000000040000000500000006000000i
+  skins:
+  - name: Porcelain
+    color:
+      serializedVersion: 2
+      rgba: 4291222002
+    weight: 6
+  - name: Peach
+    color:
+      serializedVersion: 2
+      rgba: 4289186027
+    weight: 10
+  - name: Honey
+    color:
+      serializedVersion: 2
+      rgba: 4286228953
+    weight: 8
+  - name: Tan
+    color:
+      serializedVersion: 2
+      rgba: 4284386246
+    weight: 7
+  - name: Bronze
+    color:
+      serializedVersion: 2
+      rgba: 4282740392
+    weight: 6
+  - name: Umber
+    color:
+      serializedVersion: 2
+      rgba: 4281750142
+    weight: 5
+  hairColors:
+  - name: black
+    color:
+      serializedVersion: 2
+      rgba: 4281345582
+    weight: 9
+  - name: dark brown
+    color:
+      serializedVersion: 2
+      rgba: 4280890189
+    weight: 10
+  - name: brown
+    color:
+      serializedVersion: 2
+      rgba: 4283585167
+    weight: 10
+  - name: auburn
+    color:
+      serializedVersion: 2
+      rgba: 4280957838
+    weight: 6
+  - name: ginger
+    color:
+      serializedVersion: 2
+      rgba: 4281625286
+    weight: 6
+  - name: blonde
+    color:
+      serializedVersion: 2
+      rgba: 4286103520
+    weight: 7
+  - name: platinum
+    color:
+      serializedVersion: 2
+      rgba: 4291354858
+    weight: 3
+  - name: grey
+    color:
+      serializedVersion: 2
+      rgba: 4288714652
+    weight: 3
+  fantasyHair:
+  - name: pink
+    color:
+      serializedVersion: 2
+      rgba: 4290153957
+    weight: 4
+  - name: blue
+    color:
+      serializedVersion: 2
+      rgba: 4292382558
+    weight: 3
+  - name: mint
+    color:
+      serializedVersion: 2
+      rgba: 4289119340
+    weight: 3
+  - name: lavender
+    color:
+      serializedVersion: 2
+      rgba: 4292381608
+    weight: 3
+  eyeColors:
+  - name: dark
+    color:
+      serializedVersion: 2
+      rgba: 4281740633
+    weight: 12
+  - name: brown
+    color:
+      serializedVersion: 2
+      rgba: 4280697451
+    weight: 6
+  - name: blue
+    color:
+      serializedVersion: 2
+      rgba: 4290013757
+    weight: 5
+  - name: green
+    color:
+      serializedVersion: 2
+      rgba: 4283468350
+    weight: 4
+  - name: hazel
+    color:
+      serializedVersion: 2
+      rgba: 4281232010
+    weight: 3
+  - name: grey
+    color:
+      serializedVersion: 2
+      rgba: 4285949535
+    weight: 3
+  - name: violet
+    color:
+      serializedVersion: 2
+      rgba: 4289744762
+    weight: 1
+  fabrics:
+  - name: red
+    color:
+      serializedVersion: 2
+      rgba: 4282009024
+    weight: 8
+  - name: crimson
+    color:
+      serializedVersion: 2
+      rgba: 4282068110
+    weight: 5
+  - name: orange
+    color:
+      serializedVersion: 2
+      rgba: 4281041625
+    weight: 6
+  - name: mustard
+    color:
+      serializedVersion: 2
+      rgba: 4281837012
+    weight: 6
+  - name: olive
+    color:
+      serializedVersion: 2
+      rgba: 4282026874
+    weight: 5
+  - name: green
+    color:
+      serializedVersion: 2
+      rgba: 4283071038
+    weight: 8
+  - name: teal
+    color:
+      serializedVersion: 2
+      rgba: 4287269423
+    weight: 6
+  - name: sky
+    color:
+      serializedVersion: 2
+      rgba: 4292453211
+    weight: 7
+  - name: navy
+    color:
+      serializedVersion: 2
+      rgba: 4285742894
+    weight: 6
+  - name: blue
+    color:
+      serializedVersion: 2
+      rgba: 4290075978
+    weight: 7
+  - name: purple
+    color:
+      serializedVersion: 2
+      rgba: 4288563822
+    weight: 5
+  - name: plum
+    color:
+      serializedVersion: 2
+      rgba: 4285415034
+    weight: 4
+  - name: pink
+    color:
+      serializedVersion: 2
+      rgba: 4289034969
+    weight: 5
+  - name: rose
+    color:
+      serializedVersion: 2
+      rgba: 4283585167
+    weight: 6
+  - name: brown
+    color:
+      serializedVersion: 2
+      rgba: 4281750138
+    weight: 6
+  - name: tan
+    color:
+      serializedVersion: 2
+      rgba: 4285043896
+    weight: 4
+  neutrals:
+  - name: brown
+    color:
+      serializedVersion: 2
+      rgba: 4281750138
+    weight: 8
+  - name: dark brown
+    color:
+      serializedVersion: 2
+      rgba: 4280562766
+    weight: 6
+  - name: tan
+    color:
+      serializedVersion: 2
+      rgba: 4285043896
+    weight: 5
+  - name: grey
+    color:
+      serializedVersion: 2
+      rgba: 4287004541
+    weight: 5
+  - name: charcoal
+    color:
+      serializedVersion: 2
+      rgba: 4282530618
+    weight: 7
+  - name: navy
+    color:
+      serializedVersion: 2
+      rgba: 4285742894
+    weight: 6
+  - name: cream
+    color:
+      serializedVersion: 2
+      rgba: 4291026150
+    weight: 4
+  denim:
+  - name: denim
+    color:
+      serializedVersion: 2
+      rgba: 4286994250
+    weight: 10
+  - name: dark denim
+    color:
+      serializedVersion: 2
+      rgba: 4284365359
+    weight: 6
+  - name: light denim
+    color:
+      serializedVersion: 2
+      rgba: 4290283119
+    weight: 4
+  - name: black
+    color:
+      serializedVersion: 2
+      rgba: 4282003507
+    weight: 4
+  - name: khaki
+    color:
+      serializedVersion: 2
+      rgba: 4285173668
+    weight: 4
+  - name: brown
+    color:
+      serializedVersion: 2
+      rgba: 4281748075
+    weight: 3
+  shirts:
+  - name: cream
+    color:
+      serializedVersion: 2
+      rgba: 4291947772
+    weight: 10
+  - name: white
+    color:
+      serializedVersion: 2
+      rgba: 4293849844
+    weight: 8
+  - name: light grey
+    color:
+      serializedVersion: 2
+      rgba: 4292663512
+    weight: 3
+  shoes:
+  - name: brown
+    color:
+      serializedVersion: 2
+      rgba: 4282923370
+    weight: 8
+  - name: dark brown
+    color:
+      serializedVersion: 2
+      rgba: 4280562766
+    weight: 6
+  - name: black
+    color:
+      serializedVersion: 2
+      rgba: 4281543214
+    weight: 6
+  - name: tan
+    color:
+      serializedVersion: 2
+      rgba: 4282673818
+    weight: 4
+  - name: white
+    color:
+      serializedVersion: 2
+      rgba: 4292535014
+    weight: 2
+  hatTrimColor:
+    serializedVersion: 2
+    rgba: 4291355888
+  matchHairAccentColor:
+    serializedVersion: 2
+    rgba: 4290291698
+  names:
+  - Tom
+  - Anna
+  - Max
+  - Lily
+  - Oscar
+  - Mia
+  - Leo
+  - Ruby
+  - Finn
+  - Ella
+  - Hugo
+  - Ivy
+  - Jack
+  - Nora
+  - Theo
+  - Zoe
+  - Otto
+  - Lena
+  - Felix
+  - Iris
+  - Arlo
+  - Maya
+  - Bruno
+  - Clara
+  - Dexter
+  - Elsie
+  - Gus
+  - Hazel
+  - Ike
+  - June
+  - Kip
+  - Lola
+  - Milo
+  - Nell
+  - Ollie
+  - Pip
+  - Quinn
+  - Rosa
+  - Sid
+  - Tilly
+  - Wren
+  - Yuri
+  - Abel
+  - Bea
+  - Cosmo
+  - Dot
+  - Ezra
+  - Flo
+  - Gil
+  - Mabel
+  - Rufus
+  - Greta
+  - Percy

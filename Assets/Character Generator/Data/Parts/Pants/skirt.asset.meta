@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a0634e5e5c0c41a43b2aaa24e36dc3db
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Data/Parts/Pants/skirt.asset
+  uploadId: 1068282

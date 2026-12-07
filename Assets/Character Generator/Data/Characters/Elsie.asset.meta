@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 92604c5ebbd44be18ae8dc870204f321
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Data/Characters/Elsie.asset
+  uploadId: 1068282

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 41b48df0478645a19dbc0bca71eb67a4
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Data/Characters/Leo.asset
+  uploadId: 1068282

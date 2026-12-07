@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: caa41d4fe5a2448b84cca458c3532d52
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Data/Characters/Maya.asset
+  uploadId: 1068282

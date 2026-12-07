@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74909e506097bae4e824b6131e26c65b, type: 3}
+  m_Name: Wren
+  m_EditorClassIdentifier: CharacterGenerator::PixelCharacterGenerator.CharacterData
+  id: chr_e63710f2
+  characterName: Wren
+  library: {fileID: 11400000, guid: f936bbea6aa881f4b8e4d3e1bf917133, type: 2}
+  look:
+    seed: -1049824368
+    harmony: 4
+    generatorVersion: 2
+    parts:
+    - {fileID: 11400000, guid: 28e1efda9574f8b4397113d53a761cd6, type: 2}
+    - {fileID: 11400000, guid: a1c392ffe25142e40896d2baadb6cac8, type: 2}
+    - {fileID: 0}
+    - {fileID: 11400000, guid: 0ef603af6332f314281afc7900a60831, type: 2}
+    - {fileID: 0}
+    colors:
+    - serializedVersion: 2
+      rgba: 4289186027
+    - serializedVersion: 2
+      rgba: 4283468350
+    - serializedVersion: 2
+      rgba: 4280494657
+    - serializedVersion: 2
+      rgba: 4285248420
+    - serializedVersion: 2
+      rgba: 4294101990
+    - serializedVersion: 2
+      rgba: 4287651403
+    - serializedVersion: 2
+      rgba: 4281411628
+    - serializedVersion: 2
+      rgba: 4280494657
+    - serializedVersion: 2
+      rgba: 4290291698
+    - serializedVersion: 2
+      rgba: 4291904934
+    legacyHat: {fileID: 0}
+    legacyHair: {fileID: 0}
+    legacyEyes: {fileID: 0}
+    legacyTop: {fileID: 0}
+    legacyPants: {fileID: 0}
+    legacySkin:
+      serializedVersion: 2
+      rgba: 0
+    legacyEye:
+      serializedVersion: 2
+      rgba: 0
+    legacyHairColor:
+      serializedVersion: 2
+      rgba: 0
+    legacyTopColor:
+      serializedVersion: 2
+      rgba: 0
+    legacyShirt:
+      serializedVersion: 2
+      rgba: 0
+    legacyPantsColor:
+      serializedVersion: 2
+      rgba: 0
+    legacyShoes:
+      serializedVersion: 2
+      rgba: 0
+    legacyHatColor:
+      serializedVersion: 2
+      rgba: 0
+    legacyHatAccent:
+      serializedVersion: 2
+      rgba: 0
+    legacyAccent:
+      serializedVersion: 2
+      rgba: 0
+  locks:
+    slots: 00000y
+    colors: 0000000000y
+    name: 0

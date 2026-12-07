@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b0cb8ac757664d9293a74e27e7ff9f97
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Data/Characters/Wren.asset
+  uploadId: 1068282

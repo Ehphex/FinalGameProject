@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5bd68664bb6e4122ae295b445d12c959
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Data/Characters/Ike.asset
+  uploadId: 1068282

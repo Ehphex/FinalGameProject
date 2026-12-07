@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74909e506097bae4e824b6131e26c65b, type: 3}
+  m_Name: Mia
+  m_EditorClassIdentifier: CharacterGenerator::PixelCharacterGenerator.CharacterData
+  id: chr_3f8824b9
+  characterName: Mia
+  library: {fileID: 11400000, guid: f936bbea6aa881f4b8e4d3e1bf917133, type: 2}
+  look:
+    seed: -1278473436
+    harmony: 6
+    generatorVersion: 2
+    parts:
+    - {fileID: 11400000, guid: d8ee909faa31ee848b17b4619828acc1, type: 2}
+    - {fileID: 11400000, guid: 6e7413be2afdd57408249fe987b4603e, type: 2}
+    - {fileID: 11400000, guid: 3d2698faa36266542a926eefbd780265, type: 2}
+    - {fileID: 11400000, guid: 40ad324264bc02d40bd1e7364003da7e, type: 2}
+    - {fileID: 11400000, guid: d0eac85b5152e8346bfcd992702229b8, type: 2}
+    colors:
+    - serializedVersion: 2
+      rgba: 4289186027
+    - serializedVersion: 2
+      rgba: 4285949535
+    - serializedVersion: 2
+      rgba: 4285032622
+    - serializedVersion: 2
+      rgba: 4284954925
+    - serializedVersion: 2
+      rgba: 4292341503
+    - serializedVersion: 2
+      rgba: 4285237436
+    - serializedVersion: 2
+      rgba: 4281345834
+    - serializedVersion: 2
+      rgba: 4282947801
+    - serializedVersion: 2
+      rgba: 4289452011
+    - serializedVersion: 2
+      rgba: 4293322728
+    legacyHat: {fileID: 0}
+    legacyHair: {fileID: 0}
+    legacyEyes: {fileID: 0}
+    legacyTop: {fileID: 0}
+    legacyPants: {fileID: 0}
+    legacySkin:
+      serializedVersion: 2
+      rgba: 0
+    legacyEye:
+      serializedVersion: 2
+      rgba: 0
+    legacyHairColor:
+      serializedVersion: 2
+      rgba: 0
+    legacyTopColor:
+      serializedVersion: 2
+      rgba: 0
+    legacyShirt:
+      serializedVersion: 2
+      rgba: 0
+    legacyPantsColor:
+      serializedVersion: 2
+      rgba: 0
+    legacyShoes:
+      serializedVersion: 2
+      rgba: 0
+    legacyHatColor:
+      serializedVersion: 2
+      rgba: 0
+    legacyHatAccent:
+      serializedVersion: 2
+      rgba: 0
+    legacyAccent:
+      serializedVersion: 2
+      rgba: 0
+  locks:
+    slots: 00000y
+    colors: 0000000000y
+    name: 0

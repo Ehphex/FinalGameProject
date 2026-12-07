@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 95053bb7312bf2741877cfd4498bbe31
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Materials/CharacterPalette.mat
+  uploadId: 1068282

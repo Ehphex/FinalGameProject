@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 7f63c330e6a842a7915e1d5a7945d7c5
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Data/Characters/Otto.asset
+  uploadId: 1068282

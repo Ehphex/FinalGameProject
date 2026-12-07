@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: c4038d97dccdb8141bf4522cf1bd80b8
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Shaders/CharacterPalette.shader
+  uploadId: 1068282

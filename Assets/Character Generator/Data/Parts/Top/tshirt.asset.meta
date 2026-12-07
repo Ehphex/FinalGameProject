@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5f532005a1421094f9b772dee140d871
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Data/Parts/Top/tshirt.asset
+  uploadId: 1068282

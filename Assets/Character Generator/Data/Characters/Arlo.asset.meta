@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d122a6a62ded41a5a92660e05f9b6d0a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Data/Characters/Arlo.asset
+  uploadId: 1068282

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1e53bb1113d345e79aebfbd5996577c8
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Data/Characters/Milo.asset
+  uploadId: 1068282

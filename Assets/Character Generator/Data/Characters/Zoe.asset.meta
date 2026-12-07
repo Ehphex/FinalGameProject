@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8c875a38f4c442fd91762e82bacdf29a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Data/Characters/Zoe.asset
+  uploadId: 1068282

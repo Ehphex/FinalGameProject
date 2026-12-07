@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6e7413be2afdd57408249fe987b4603e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Data/Parts/Hair/fluffy.asset
+  uploadId: 1068282

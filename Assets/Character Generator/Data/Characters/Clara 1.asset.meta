@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f6a9f9a9b5b6425da70614fa6e9f0de3
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Data/Characters/Clara 1.asset
+  uploadId: 1068282

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4045ec10815f4bab9e297fbbd486e129
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Data/Characters/Tom.asset
+  uploadId: 1068282

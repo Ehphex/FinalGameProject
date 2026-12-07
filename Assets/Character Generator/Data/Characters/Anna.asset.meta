@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 486f32709ec947e2bd67d7881aa2a6c7
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Data/Characters/Anna.asset
+  uploadId: 1068282

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 9d109f434bc48e74483b49244a118b67
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Data/Parts/Hair/pigtails.asset
+  uploadId: 1068282

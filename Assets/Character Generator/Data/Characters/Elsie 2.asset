@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74909e506097bae4e824b6131e26c65b, type: 3}
+  m_Name: Elsie 2
+  m_EditorClassIdentifier: CharacterGenerator::PixelCharacterGenerator.CharacterData
+  id: chr_d675b920
+  characterName: Elsie 2
+  library: {fileID: 11400000, guid: f936bbea6aa881f4b8e4d3e1bf917133, type: 2}
+  look:
+    seed: 59016923
+    harmony: 1
+    generatorVersion: 2
+    parts:
+    - {fileID: 0}
+    - {fileID: 11400000, guid: a1c392ffe25142e40896d2baadb6cac8, type: 2}
+    - {fileID: 11400000, guid: 3d2698faa36266542a926eefbd780265, type: 2}
+    - {fileID: 11400000, guid: eb74674d1c259244eaa4c9a39e45c52c, type: 2}
+    - {fileID: 0}
+    colors:
+    - serializedVersion: 2
+      rgba: 4289186027
+    - serializedVersion: 2
+      rgba: 4281740633
+    - serializedVersion: 2
+      rgba: 4281626568
+    - serializedVersion: 2
+      rgba: 4283585223
+    - serializedVersion: 2
+      rgba: 4293522166
+    - serializedVersion: 2
+      rgba: 4281288303
+    - serializedVersion: 2
+      rgba: 4280628308
+    - serializedVersion: 2
+      rgba: 4282269347
+    - serializedVersion: 2
+      rgba: 4292013043
+    - serializedVersion: 2
+      rgba: 4283782642
+    legacyHat: {fileID: 0}
+    legacyHair: {fileID: 0}
+    legacyEyes: {fileID: 0}
+    legacyTop: {fileID: 0}
+    legacyPants: {fileID: 0}
+    legacySkin:
+      serializedVersion: 2
+      rgba: 0
+    legacyEye:
+      serializedVersion: 2
+      rgba: 0
+    legacyHairColor:
+      serializedVersion: 2
+      rgba: 0
+    legacyTopColor:
+      serializedVersion: 2
+      rgba: 0
+    legacyShirt:
+      serializedVersion: 2
+      rgba: 0
+    legacyPantsColor:
+      serializedVersion: 2
+      rgba: 0
+    legacyShoes:
+      serializedVersion: 2
+      rgba: 0
+    legacyHatColor:
+      serializedVersion: 2
+      rgba: 0
+    legacyHatAccent:
+      serializedVersion: 2
+      rgba: 0
+    legacyAccent:
+      serializedVersion: 2
+      rgba: 0
+  locks:
+    slots: 00000y
+    colors: 0000000000y
+    name: 0

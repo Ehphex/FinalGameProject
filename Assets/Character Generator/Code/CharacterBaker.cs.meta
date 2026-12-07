@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 6f444caf39840b047ba60d77d6937e0d
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Code/CharacterBaker.cs
+  uploadId: 1068282

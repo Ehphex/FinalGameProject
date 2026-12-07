@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 90f1e61001cb41feb76e9ae22c856a90
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Data/Characters/Rosa.asset
+  uploadId: 1068282

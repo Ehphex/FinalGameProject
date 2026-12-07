@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 268ebbd980d571748a04d74a894de1fb
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Data/Parts/Hair/sidepart.asset
+  uploadId: 1068282

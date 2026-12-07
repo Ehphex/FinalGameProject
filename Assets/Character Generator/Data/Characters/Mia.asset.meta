@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 44ef8e2b8cb240a4b394c2d12abd1b73
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Data/Characters/Mia.asset
+  uploadId: 1068282

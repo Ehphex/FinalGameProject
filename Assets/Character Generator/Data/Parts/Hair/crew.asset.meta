@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a1c392ffe25142e40896d2baadb6cac8
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Data/Parts/Hair/crew.asset
+  uploadId: 1068282

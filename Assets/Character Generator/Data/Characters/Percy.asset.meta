@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 02e129918cc84147acebb2b8ecce59ed
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Data/Characters/Percy.asset
+  uploadId: 1068282

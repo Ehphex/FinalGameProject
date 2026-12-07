@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: eb74674d1c259244eaa4c9a39e45c52c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 431322
+  packageName: PixelFolk - 2D Character Generator
+  packageVersion: 1.0
+  assetPath: Assets/Character Generator/Data/Parts/Top/hoodie.asset
+  uploadId: 1068282

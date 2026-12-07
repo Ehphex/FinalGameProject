@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74909e506097bae4e824b6131e26c65b, type: 3}
+  m_Name: Cosmo
+  m_EditorClassIdentifier: CharacterGenerator::PixelCharacterGenerator.CharacterData
+  id: chr_516d217f
+  characterName: Cosmo
+  library: {fileID: 11400000, guid: f936bbea6aa881f4b8e4d3e1bf917133, type: 2}
+  look:
+    seed: -1978198859
+    harmony: 3
+    generatorVersion: 2
+    parts:
+    - {fileID: 0}
+    - {fileID: 11400000, guid: 11184b9706d5f8447b35a3fb8b4224f9, type: 2}
+    - {fileID: 11400000, guid: 5ab1c8617b203294c8854815e0dbb780, type: 2}
+    - {fileID: 0}
+    - {fileID: 0}
+    colors:
+    - serializedVersion: 2
+      rgba: 4289186027
+    - serializedVersion: 2
+      rgba: 4281740633
+    - serializedVersion: 2
+      rgba: 4281345069
+    - serializedVersion: 2
+      rgba: 4282146425
+    - serializedVersion: 2
+      rgba: 4293313704
+    - serializedVersion: 2
+      rgba: 4291489279
+    - serializedVersion: 2
+      rgba: 4281477421
+    - serializedVersion: 2
+      rgba: 4291727196
+    - serializedVersion: 2
+      rgba: 4291420651
+    - serializedVersion: 2
+      rgba: 4293892435
+    legacyHat: {fileID: 0}
+    legacyHair: {fileID: 0}
+    legacyEyes: {fileID: 0}
+    legacyTop: {fileID: 0}
+    legacyPants: {fileID: 0}
+    legacySkin:
+      serializedVersion: 2
+      rgba: 0
+    legacyEye:
+      serializedVersion: 2
+      rgba: 0
+    legacyHairColor:
+      serializedVersion: 2
+      rgba: 0
+    legacyTopColor:
+      serializedVersion: 2
+      rgba: 0
+    legacyShirt:
+      serializedVersion: 2
+      rgba: 0
+    legacyPantsColor:
+      serializedVersion: 2
+      rgba: 0
+    legacyShoes:
+      serializedVersion: 2
+      rgba: 0
+    legacyHatColor:
+      serializedVersion: 2
+      rgba: 0
+    legacyHatAccent:
+      serializedVersion: 2
+      rgba: 0
+    legacyAccent:
+      serializedVersion: 2
+      rgba: 0
+  locks:
+    slots: 00000y
+    colors: 0000000000y
+    name: 0
