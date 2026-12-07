@@ -173,16 +173,13 @@ public class PlayerController : MonoBehaviour
         rb.linearVelocity = moveInput * (movementSpeed * sprintMultiplier);
 
         // Flip the player's sprite based on the horizontal movement direction
-        if (spriteRenderer != null)
+          if (moveX < 0f)
         {
-            if (Input.GetKey(KeyCode.LeftArrow) || moveX < 0)
-            {
-                spriteRenderer.flipX = true;
-            }
-            else if (Input.GetKey(KeyCode.RightArrow) || moveX < 0)
-            {
-                spriteRenderer.flipX = false;
-            }
+            transform.localScale = new Vector3(Mathf.Abs(transform.localScale.x), transform.localScale.y, transform.localScale.z);
+        }
+        else if (moveX > 0f)
+        {
+            transform.localScale = new Vector3(-Mathf.Abs(transform.localScale.x), transform.localScale.y, transform.localScale.z);
         }
     }
 
