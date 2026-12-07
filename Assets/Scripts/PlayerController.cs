@@ -29,6 +29,16 @@ public class PlayerController : MonoBehaviour
         moveInput.Normalize();
         Vector2 moveVelocity = moveInput * movementSpeed * Time.fixedDeltaTime * sprintMultiplier;
         rb.linearVelocity = moveVelocity;
+
+        // Flip the player left or right based on horizontal arrow/key input.
+        if (moveX < 0f)
+        {
+            transform.localScale = new Vector3(Mathf.Abs(transform.localScale.x), transform.localScale.y, transform.localScale.z);
+        }
+        else if (moveX > 0f)
+        {
+            transform.localScale = new Vector3(-Mathf.Abs(transform.localScale.x), transform.localScale.y, transform.localScale.z);
+        }
     }
 
     private void OnTriggerEnter2D(Collider2D other)
