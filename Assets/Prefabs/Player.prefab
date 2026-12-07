@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 8903698099264210427}
   - component: {fileID: 1685034089149108311}
   - component: {fileID: 289251016904209843}
+<<<<<<< Updated upstream
   - component: {fileID: 4500174732134079375}
   - component: {fileID: 8441906111689994106}
   - component: {fileID: -3171294240669100040}
@@ -21,6 +22,14 @@ GameObject:
   - component: {fileID: -1322854522731592021}
   - component: {fileID: -6102837277153983966}
   - component: {fileID: 6985372956782613637}
+=======
+  - component: {fileID: -4102574223297784137}
+  - component: {fileID: 964345279375701621}
+  - component: {fileID: -8368472069558897062}
+  - component: {fileID: -1455365423281980702}
+  - component: {fileID: 7276512145383619836}
+  - component: {fileID: -509557505704260341}
+>>>>>>> Stashed changes
   m_Layer: 7
   m_Name: Player
   m_TagString: Player
@@ -38,7 +47,11 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -2.15, y: 1.48, z: 0}
+<<<<<<< Updated upstream
   m_LocalScale: {x: 1.25, y: 1.6883554, z: 3.353904}
+=======
+  m_LocalScale: {x: 1.2500001, y: 1.6883556, z: 3.3539042}
+>>>>>>> Stashed changes
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
@@ -92,7 +105,11 @@ SpriteRenderer:
   m_SortingLayer: 2
   m_SortingOrder: 0
   m_MaskInteraction: 0
+<<<<<<< Updated upstream
   m_Sprite: {fileID: -506532136, guid: 08e557c8656174dfab8b334a59450c1b, type: 3}
+=======
+  m_Sprite: {fileID: -18691874, guid: 08e557c8656174dfab8b334a59450c1b, type: 3}
+>>>>>>> Stashed changes
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -203,6 +220,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4b92649541f4c6a4c98cb937fcedf9ac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InventoryController
+<<<<<<< Updated upstream
   inventoryUI: {fileID: 0}
   inventoryData: {fileID: 11400000, guid: 03494c08f293e5440825bc1428c1f7e4, type: 2}
   dropClip: {fileID: 8300000, guid: e6b5aec2779b9af498975a2631061505, type: 3}
@@ -212,6 +230,27 @@ MonoBehaviour:
     item: {fileID: 11400000, guid: 6439721737e7ff442b037e90c10af4f2, type: 2}
     itemState: []
 --- !u!114 &4500174732134079375
+=======
+  inventoryUI: {fileID: -4903317885423316884, guid: 61117279d5e8c294c8a6557955992d12, type: 3}
+  inventoryData: {fileID: 11400000, guid: 03494c08f293e5440825bc1428c1f7e4, type: 2}
+  dropClip: {fileID: 8300000, guid: e6b5aec2779b9af498975a2631061505, type: 3}
+  audioSource: {fileID: 7276512145383619836}
+  initialItems: []
+--- !u!114 &-4102574223297784137
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6238802216583597907}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba835015bf5d65c45b6c53fd93e98cb7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PickupSystem
+  inventoryData: {fileID: 11400000, guid: 03494c08f293e5440825bc1428c1f7e4, type: 2}
+--- !u!114 &964345279375701621
+>>>>>>> Stashed changes
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -223,17 +262,25 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d2ea9f3c1d135e146bb2577fab0f3dc4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Version2.Health
+<<<<<<< Updated upstream
   maxHealth: 100
+=======
+  maxHealth: 10
+>>>>>>> Stashed changes
   currentHealth: {fileID: 11400000, guid: 66331d47d05d8c0449ce389c20c02eb9, type: 2}
   renderer: {fileID: 1970404885381989602}
   flashTime: 0.2
   OnHealthChange:
     m_PersistentCalls:
       m_Calls: []
+<<<<<<< Updated upstream
   OnDied:
     m_PersistentCalls:
       m_Calls: []
 --- !u!114 &8441906111689994106
+=======
+--- !u!114 &-8368472069558897062
+>>>>>>> Stashed changes
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -245,12 +292,37 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5cc4f35da85713143a23dafb8950a643, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Version2.Stamina
+<<<<<<< Updated upstream
   maxStamina: 100
+=======
+  maxStamina: 10
+>>>>>>> Stashed changes
   currentStamina: {fileID: 11400000, guid: 8341a875435490c49803ee4f49cd9163, type: 2}
   OnStaminaChange:
     m_PersistentCalls:
       m_Calls: []
+<<<<<<< Updated upstream
 --- !u!82 &-3171294240669100040
+=======
+--- !u!114 &-1455365423281980702
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6238802216583597907}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 60c28b5666cefc64787fc1f401bfb8a2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AgentWeapon
+  weapon: {fileID: 0}
+  inventoryData: {fileID: 11400000, guid: 03494c08f293e5440825bc1428c1f7e4, type: 2}
+  OnWeaponChanged:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!82 &7276512145383619836
+>>>>>>> Stashed changes
 AudioSource:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -347,6 +419,7 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+<<<<<<< Updated upstream
 --- !u!114 &-6926783334803511518
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -361,6 +434,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PickupSystem
   inventoryData: {fileID: 11400000, guid: 03494c08f293e5440825bc1428c1f7e4, type: 2}
 --- !u!114 &-1322854522731592021
+=======
+--- !u!114 &-509557505704260341
+>>>>>>> Stashed changes
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -375,13 +451,20 @@ MonoBehaviour:
   bonusDamage: 0
   isPlayer: 1
   maxMeleeHealth: 100
+<<<<<<< Updated upstream
   maxRangeHealth: 100
   meleeDamage: 12
   rangeDamage: 12
+=======
+  maxRangeHealth: 80
+  meleeDamage: 12
+  rangeDamage: 10
+>>>>>>> Stashed changes
   guardReduction: 0.5
   enemyTarget: {fileID: 0}
   meleeHealthSlider: {fileID: 0}
   rangeHealthSlider: {fileID: 0}
+<<<<<<< Updated upstream
 --- !u!114 &-6102837277153983966
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -417,3 +500,5 @@ MonoBehaviour:
   OnGoldChange:
     m_PersistentCalls:
       m_Calls: []
+=======
+>>>>>>> Stashed changes

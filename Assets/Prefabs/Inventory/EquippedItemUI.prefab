@@ -164,6 +164,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e00cab966b72e640a1a5fcaf3f56b2e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EquippedItemUI
-  agentWeapon: {fileID: 0}
-  equippedIcon: {fileID: 0}
+  agentWeapon: {fileID: -1455365423281980702, guid: 92780c305bef1b34c9d48c591f8c0801, type: 3}
+  equippedIcon: {fileID: 7448020889108127842}
   strengthText: {fileID: 0}

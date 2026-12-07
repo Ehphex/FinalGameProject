@@ -40,21 +40,6 @@ public class TurnBasedBattleManager : MonoBehaviour
             enemy.SetTarget(player);
         }
 
-        if (player != null)
-        {
-            if (playerWeapon == null)
-            {
-                playerWeapon = FindAnyObjectByType<AgentWeapon>();
-            }
-
-            SyncWeaponBonus();
-
-            if (playerWeapon != null && playerWeapon.OnWeaponChanged != null)
-            {
-                playerWeapon.OnWeaponChanged.AddListener(HandleWeaponChanged);
-            }
-        }
-
         if (meleeButton != null)
         {
             meleeButton.onClick.AddListener(PlayerMeleeAttack);
@@ -74,30 +59,6 @@ public class TurnBasedBattleManager : MonoBehaviour
         if (battleText != null)
         {
             battleText.text = "Your turn";
-        }
-    }
-
-    private void HandleWeaponChanged(Equiippa arg0)
-    {
-        SyncWeaponBonus();
-    }
-
-    private void SyncWeaponBonus()
-    {
-        if (player == null)
-        {
-            return;
-        }
-
-        int strength = playerWeapon != null ? playerWeapon.WeaponStrength : 0;
-        player.SetBonusDamage(strength);
-    }
-
-    private void OnDestroy()
-    {
-        if (playerWeapon != null && playerWeapon.OnWeaponChanged != null)
-        {
-            playerWeapon.OnWeaponChanged.RemoveListener(HandleWeaponChanged);
         }
     }
 

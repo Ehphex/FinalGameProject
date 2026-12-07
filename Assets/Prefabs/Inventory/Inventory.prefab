@@ -243,7 +243,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 92eb299e9c788814a8b7ee15cda2bca0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InventoryPage
-  itemPrefab: {fileID: 5582277889864893943, guid: d8790b26fc6efd545a367f245f815815, type: 3}
+  itemPrefab: {fileID: 0}
   contentPanel: {fileID: 1625677915807116657}
   itemDescription: {fileID: 7598665309574786956}
   mouseFollower: {fileID: 0}

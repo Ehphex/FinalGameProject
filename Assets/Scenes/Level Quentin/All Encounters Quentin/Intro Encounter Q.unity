@@ -258,6 +258,28 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 41399273}
   m_CullTransparentMesh: 1
+--- !u!114 &85695981 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: -509557505704260341, guid: 92780c305bef1b34c9d48c591f8c0801, type: 3}
+  m_PrefabInstance: {fileID: 934054266}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f4f10f275d04432bb85635f42008866, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AttackScript
+--- !u!114 &85695982 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: -1455365423281980702, guid: 92780c305bef1b34c9d48c591f8c0801, type: 3}
+  m_PrefabInstance: {fileID: 934054266}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 60c28b5666cefc64787fc1f401bfb8a2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AgentWeapon
 --- !u!1 &173373609
 GameObject:
   m_ObjectHideFlags: 0
@@ -541,13 +563,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3f4f10f275d04432bb85635f42008866, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AttackScript
+  bonusDamage: 0
   isPlayer: 0
   maxMeleeHealth: 30
   maxRangeHealth: 30
   meleeDamage: 0
   rangeDamage: 0
   guardReduction: 0
-  enemyTarget: {fileID: 517408871}
+  enemyTarget: {fileID: 85695981}
   meleeHealthSlider: {fileID: 1661078213}
   rangeHealthSlider: {fileID: 454390014}
 --- !u!4 &257056898
@@ -860,6 +883,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3f4f10f275d04432bb85635f42008866, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  bonusDamage: 0
   isPlayer: 1
   maxMeleeHealth: 100
   maxRangeHealth: 80
@@ -988,6 +1012,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3f4f10f275d04432bb85635f42008866, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AttackScript
+  bonusDamage: 0
   isPlayer: 1
   maxMeleeHealth: 100
   maxRangeHealth: 100
@@ -1704,6 +1729,87 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!1001 &934054266
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -509557505704260341, guid: 92780c305bef1b34c9d48c591f8c0801, type: 3}
+      propertyPath: enemyTarget
+      value: 
+      objectReference: {fileID: 257056897}
+    - target: {fileID: -509557505704260341, guid: 92780c305bef1b34c9d48c591f8c0801, type: 3}
+      propertyPath: rangeDamage
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: -509557505704260341, guid: 92780c305bef1b34c9d48c591f8c0801, type: 3}
+      propertyPath: maxRangeHealth
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: -509557505704260341, guid: 92780c305bef1b34c9d48c591f8c0801, type: 3}
+      propertyPath: meleeHealthSlider
+      value: 
+      objectReference: {fileID: 2021452568}
+    - target: {fileID: -509557505704260341, guid: 92780c305bef1b34c9d48c591f8c0801, type: 3}
+      propertyPath: rangeHealthSlider
+      value: 
+      objectReference: {fileID: 1744388509}
+    - target: {fileID: 6238802216583597907, guid: 92780c305bef1b34c9d48c591f8c0801, type: 3}
+      propertyPath: m_Name
+      value: Player (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6238802216583597907, guid: 92780c305bef1b34c9d48c591f8c0801, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6307229544031152269, guid: 92780c305bef1b34c9d48c591f8c0801, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 4673356
+      objectReference: {fileID: 0}
+    - target: {fileID: 6307229544031152269, guid: 92780c305bef1b34c9d48c591f8c0801, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1491510.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 6307229544031152269, guid: 92780c305bef1b34c9d48c591f8c0801, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6307229544031152269, guid: 92780c305bef1b34c9d48c591f8c0801, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6307229544031152269, guid: 92780c305bef1b34c9d48c591f8c0801, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6307229544031152269, guid: 92780c305bef1b34c9d48c591f8c0801, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6307229544031152269, guid: 92780c305bef1b34c9d48c591f8c0801, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6307229544031152269, guid: 92780c305bef1b34c9d48c591f8c0801, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6307229544031152269, guid: 92780c305bef1b34c9d48c591f8c0801, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6307229544031152269, guid: 92780c305bef1b34c9d48c591f8c0801, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 92780c305bef1b34c9d48c591f8c0801, type: 3}
 --- !u!1 &960812937
 GameObject:
   m_ObjectHideFlags: 0
@@ -2763,7 +2869,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 582b1a314c0594763aa7e4b1aadfcb58, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TurnBasedBattleManager
-  player: {fileID: 517408871}
+  playerWeapon: {fileID: 85695982}
+  player: {fileID: 85695981}
   enemy: {fileID: 257056897}
   meleeButton: {fileID: 1331252076}
   rangeButton: {fileID: 1798320726}
@@ -4386,6 +4493,7 @@ SceneRoots:
   - {fileID: 480768085}
   - {fileID: 628703927}
   - {fileID: 517408872}
+  - {fileID: 934054266}
   - {fileID: 257056898}
   - {fileID: 173373610}
   - {fileID: 611581129}
