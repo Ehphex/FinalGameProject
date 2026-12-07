@@ -3353,6 +3353,7 @@ GameObject:
   - component: {fileID: 1888851524}
   - component: {fileID: 1888851523}
   - component: {fileID: 1888851525}
+  - component: {fileID: 1888851526}
   m_Layer: 0
   m_Name: Bogeyman E1
   m_TagString: Untagged
@@ -3457,6 +3458,22 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!111 &1888851526
+Animation:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1888851522}
+  m_Enabled: 1
+  serializedVersion: 4
+  m_Animation: {fileID: 7400000, guid: 7434651164b9644acaeed5c9f6755b32, type: 2}
+  m_Animations: []
+  m_WrapMode: 0
+  m_PlayAutomatically: 1
+  m_AnimatePhysics: 0
+  m_UpdateMode: 0
+  m_CullingType: 0
 --- !u!1 &1955287161
 GameObject:
   m_ObjectHideFlags: 0
