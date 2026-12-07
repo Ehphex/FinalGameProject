@@ -62,6 +62,7 @@ public class PlayerController : MonoBehaviour
 
     private Rigidbody2D rb;
     private Transform spawnPoint;
+    private SpriteRenderer spriteRenderer;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -76,6 +77,11 @@ public class PlayerController : MonoBehaviour
         rb = GetComponent<Rigidbody2D>(); // Get the Rigidbody2D component attached to the player
         FindSpawnPoint();
         ResolveUIReferences();
+        spriteRenderer = GetComponent<SpriteRenderer>();
+        if (spriteRenderer == null)
+        {
+            spriteRenderer = GetComponentInChildren<SpriteRenderer>();
+        }
         RecordDungeonProgress(SceneManager.GetActiveScene().buildIndex);
     }
 
@@ -165,6 +171,19 @@ public class PlayerController : MonoBehaviour
             moveInput.Normalize();
         }
         rb.linearVelocity = moveInput * (movementSpeed * sprintMultiplier);
+
+        // Flip the player's sprite based on the horizontal movement direction
+        if (spriteRenderer != null)
+        {
+            if (Input.GetKey(KeyCode.LeftArrow) || moveX < 0)
+            {
+                spriteRenderer.flipX = true;
+            }
+            else if (Input.GetKey(KeyCode.RightArrow) || moveX < 0)
+            {
+                spriteRenderer.flipX = false;
+            }
+        }
     }
 
     private void OnTriggerEnter2D(Collider2D other)
