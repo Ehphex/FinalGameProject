@@ -12,4 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 73853f73e16954945a36cec12210bd4f, type: 3}
   m_Name: PlayerHealthData
   m_EditorClassIdentifier: Assembly-CSharp::Version3.FieldSO
-  _value: 10
+  _value: 50

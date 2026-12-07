@@ -1,34 +1,170 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
+using Yarn.Unity;
 
 public class PlayerController : MonoBehaviour
 {
-    [SerializeField] GameObject spawnPoint;
+    [SerializeField] private string spawnObjectName = "PlayerSpawn";
+
+    [SerializeField] private int minDungeonBuildIndex = 11;
+    [SerializeField] private int maxDungeonBuildIndex = 18;
+
+    [SerializeField] private ShopCOntroll shopController;
+    [SerializeField] private DialogueRunner dialogueRunner;
+
+    [SerializeField] private int hazardDamage = 5;
+    [SerializeField] private Version2.Health playerHealth;
+
+    private bool IsShopOpen()
+    {
+        if (shopController == null || !shopController.isActiveAndEnabled)
+        {
+            shopController = FindAnyObjectByType<ShopCOntroll>();
+        }
+
+        return shopController != null && shopController.isActiveAndEnabled && shopController.IsOpen;
+    }
+
+    private bool IsAnyDialogueRunning()
+    {
+        if (dialogueRunner != null && dialogueRunner.isActiveAndEnabled && dialogueRunner.IsDialogueRunning)
+        {
+            return true;
+        }
+
+        DialogueRunner[] runners = FindObjectsByType<DialogueRunner>();
+        for (int i = 0; i < runners.Length; i++)
+        {
+            if (runners[i] != null && runners[i].isActiveAndEnabled && runners[i].IsDialogueRunning)
+            {
+                dialogueRunner = runners[i];
+                return true;
+            }
+        }
+
+        return false;
+    }
+
+    public bool IsMovementBlockedByUI => IsShopOpen() || IsAnyDialogueRunning();
+
+    private int furthestDungeonBuildIndex;
+
+    public int FurthestDungeonBuildIndex =>
+        Mathf.Clamp(furthestDungeonBuildIndex, minDungeonBuildIndex, maxDungeonBuildIndex);
+
     public float movementSpeed = 5f;
 
     public bool canMove = true;
 
-    private Rigidbody2D rb; 
+    private static PlayerController instance;
+
+    private Rigidbody2D rb;
+    private Transform spawnPoint;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Awake()
     {
+        if (instance != null && instance != this)
+        {
+            Destroy(gameObject);
+            return;
+        }
+        furthestDungeonBuildIndex = minDungeonBuildIndex;
         rb = GetComponent<Rigidbody2D>(); // Get the Rigidbody2D component attached to the player
-    }  
+        FindSpawnPoint();
+        ResolveUIReferences();
+        RecordDungeonProgress(SceneManager.GetActiveScene().buildIndex);
+    }
+
+    private void OnEnable()
+    {
+        SceneManager.sceneLoaded += OnSceneLoaded;
+    }
+
+    private void OnDisable()
+    {
+        SceneManager.sceneLoaded -= OnSceneLoaded;
+    }
+
+    private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
+    {
+        FindSpawnPoint();
+        ResolveUIReferences();
+        RecordDungeonProgress(scene.buildIndex);
+    }
+
+
+
+    private void RecordDungeonProgress(int buildIndex)
+    {
+       if (buildIndex >= minDungeonBuildIndex && buildIndex <= maxDungeonBuildIndex)
+        {
+            if (buildIndex > furthestDungeonBuildIndex)
+            {
+                furthestDungeonBuildIndex = buildIndex;
+                Debug.Log($"[PlayerController] Updated furthest dungeon build index to {furthestDungeonBuildIndex}");
+            }
+        }
+    }
+
+    private void ResolveUIReferences()
+    {
+        if (playerHealth == null)
+        {
+            playerHealth = GetComponent<Version2.Health>();
+            if (playerHealth == null)
+            {
+                playerHealth = FindAnyObjectByType<Version2.Health>();
+            }
+        }
+
+        if (shopController == null)
+        {
+            shopController = FindAnyObjectByType<ShopCOntroll>();
+        }
+
+        if (dialogueRunner == null)
+        {
+            dialogueRunner = FindAnyObjectByType<DialogueRunner>();
+        }
+    }
+
+    private void FindSpawnPoint()
+    {
+        GameObject spawnObject = GameObject.Find(spawnObjectName);
+        if (spawnObject != null)
+        {
+            spawnPoint = spawnObject.transform;
+        }
+        else
+        {
+            spawnPoint = null;
+            Debug.LogWarning($"Could not find spawn object '{spawnObjectName}' in scene '{SceneManager.GetActiveScene().name}'.", this);
+        }
+    }
 
     // Update is called once per frame
     void FixedUpdate()
     {
+        if (!canMove || IsMovementBlockedByUI || rb == null)
+        {
+            if (rb != null) rb.linearVelocity = Vector2.zero;
+            return;
+        }
         // Get input from the player for horizontal and vertical movement 
-        float moveX = Input.GetAxis("Horizontal");
-        float moveY = Input.GetAxis("Vertical");
+        float moveX = Input.GetAxisRaw("Horizontal");
+        float moveY = Input.GetAxisRaw("Vertical");
         float sprintMultiplier = Input.GetKey(KeyCode.LeftShift) ? 2f : 1f; // Sprint multiplier when Left Shift is held down
 
         Vector2 moveInput = new Vector2(moveX, moveY);
-        moveInput.Normalize();
-        Vector2 moveVelocity = moveInput * movementSpeed * Time.fixedDeltaTime * sprintMultiplier;
-        rb.linearVelocity = moveVelocity;
+        if (moveInput.sqrMagnitude > 1f)
+        {
+            moveInput.Normalize();
+        }
+        rb.linearVelocity = moveInput * (movementSpeed * sprintMultiplier);
     }
 
     private void OnTriggerEnter2D(Collider2D other)
@@ -36,7 +172,23 @@ public class PlayerController : MonoBehaviour
         if (other.CompareTag("Arrow") || other.CompareTag("redtile"))
         {
             Debug.Log("Touched");
-            transform.position = spawnPoint.transform.position;
+            if (playerHealth == null)
+            {
+                playerHealth = GetComponent<Version2.Health>() ?? FindAnyObjectByType<Version2.Health>();
+            }
+
+            if (playerHealth != null)
+            {
+                playerHealth.Reduce(hazardDamage);
+            }
+            
+            if (spawnPoint != null && rb != null)
+            {
+                rb.linearVelocity = Vector2.zero;
+                rb.position = spawnPoint.position;
+                transform.position = spawnPoint.position;
+            }
+
             if (other.gameObject.CompareTag("Arrow"))
             {
                  Destroy(other.gameObject);

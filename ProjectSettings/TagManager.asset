@@ -19,6 +19,9 @@ TagManager:
   - guard1
   - guard2
   - guard3
+  - random3
+  - random4
+  - egg
   layers:
   - Default
   - TransparentFX
@@ -67,6 +70,9 @@ TagManager:
     locked: 0
   - name: Tiles
     uniqueID: 2051478935
+    locked: 0
+  - name: Background
+    uniqueID: 717055229
     locked: 0
   m_RenderingLayers:
   - Default

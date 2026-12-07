@@ -23,6 +23,18 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Level Ehphex/All Encounters Ehphex/Encounter 4 E.unity
     guid: dc7be241feaff40c6a05813e52982c7f
+  - enabled: 1
+    path: Assets/Scenes/Level Ehphex/All Encounters Ehphex/Encounter 5 E.unity
+    guid: 29d589bc6f0954f3097b6b643062d67c
+  - enabled: 1
+    path: Assets/Scenes/Level Ehphex/All Encounters Ehphex/Encounter 6 E.unity
+    guid: cee31ba501dc848859836ff209cbd40d
+  - enabled: 1
+    path: Assets/Scenes/Level Ehphex/All Encounters Ehphex/Encounter 7 E.unity
+    guid: 468ddcc5657b44667a92ac940998c6fe
+  - enabled: 1
+    path: Assets/Scenes/Level Ehphex/All Encounters Ehphex/Encounter 8 E.unity
+    guid: db4136dc7ffd040fdba1e40b0e084b6a
   - enabled: 0
     path: Assets/Scenes/Encounter 2.unity
     guid: 7f2353840a1ea4cce998452247fb136a
@@ -41,6 +53,18 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Level Ehphex/Level 4.unity
     guid: a11bd375d17a3194990cb05bed8979e7
+  - enabled: 1
+    path: Assets/Scenes/Level Ehphex/Level 5.unity
+    guid: 7bd12d3b29cbb204dae071dde6d9d5ab
+  - enabled: 1
+    path: Assets/Scenes/Level Ehphex/Level 6.unity
+    guid: 85e43a088007a7d4eae5f7880dcdf357
+  - enabled: 1
+    path: Assets/Scenes/Level Ehphex/Level 7.unity
+    guid: 42254a6cb2dff7a4388a3559a3a3d672
+  - enabled: 1
+    path: Assets/Scenes/Level Ehphex/Level 8.unity
+    guid: 5e2792b6c1b1bcf44a62bfdacd6c83d5
   - enabled: 1
     path: Assets/Scenes/Level Ehphex/Random Encounter Ehphex/Level 1 - 2 enemies/Encounter
       9 E.unity
@@ -73,6 +97,38 @@ EditorBuildSettings:
     path: Assets/Scenes/Level Ehphex/Random Encounter Ehphex/Level 3 - 4 eneimes/Encounter
       16 E.unity
     guid: 280b07517e357440dbcea3f298d36724
+  - enabled: 1
+    path: Assets/Scenes/Level Ehphex/Random Encounter Ehphex/Level 5 - 6 enemies/Encounter
+      17 E.unity
+    guid: 2d7eb691c178a40918ccd21d29715a87
+  - enabled: 1
+    path: Assets/Scenes/Level Ehphex/Random Encounter Ehphex/Level 5 - 6 enemies/Encounter
+      18 E.unity
+    guid: ec87999e42ec348af914676fb7173218
+  - enabled: 1
+    path: Assets/Scenes/Level Ehphex/Random Encounter Ehphex/Level 5 - 6 enemies/Encounter
+      19 E.unity
+    guid: a02a7d834d54b412cbc2b904a30c4b2d
+  - enabled: 1
+    path: Assets/Scenes/Level Ehphex/Random Encounter Ehphex/Level 5 - 6 enemies/Encounter
+      20 E.unity
+    guid: 50c19ad1fe2924d0d9f0f996b4b34663
+  - enabled: 1
+    path: Assets/Scenes/Level Ehphex/Random Encounter Ehphex/Level 7 - 8 enemies/Encounter
+      21 E.unity
+    guid: 7e6a7843f2c8546af95ccd8af222b1d3
+  - enabled: 1
+    path: Assets/Scenes/Level Ehphex/Random Encounter Ehphex/Level 7 - 8 enemies/Encounter
+      22 E.unity
+    guid: 8d58ca9e2bad54d5f894333e0394e93f
+  - enabled: 1
+    path: Assets/Scenes/Level Ehphex/Random Encounter Ehphex/Level 7 - 8 enemies/Encounter
+      23 E.unity
+    guid: 01cc7cf2f002f41a08a7a66eaf111381
+  - enabled: 1
+    path: Assets/Scenes/Level Ehphex/Random Encounter Ehphex/Level 7 - 8 enemies/Encounter
+      24 E.unity
+    guid: 57a4a73487e544f00b1d0c636755a701
   - enabled: 0
     path: Assets/Scenes/Level Quentin/Entrance Q.unity
     guid: c61a8a2bf1f954643851285c4669397d

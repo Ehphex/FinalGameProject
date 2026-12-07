@@ -2,9 +2,13 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+using Inventory.Model;
 
 public class TurnBasedBattleManager : MonoBehaviour
 {
+    [Header("Equipment")]
+    [SerializeField] private AgentWeapon playerWeapon;
+
     [Header("Combatants")]
     [SerializeField] private AttackScript player;
     [SerializeField] private AttackScript enemy;
@@ -14,9 +18,17 @@ public class TurnBasedBattleManager : MonoBehaviour
     [SerializeField] private Button rangeButton;
     [SerializeField] private Button guardButton;
 
+    [Header("Rewards")]
+    [SerializeField] private int killGoldReward = 100;
+    [SerializeField] private int captureGoldReward = 50;
+    [SerializeField] private int bossGoldBonus = 25;
+
+    [SerializeField] private int[] bossSceneBuildIndices;
+
     [Header("Battle UI")]
     [SerializeField] private Text battleText;
     [SerializeField] private float enemyTurnDelay = 1.2f;
+    [SerializeField] private float defeatMessageDelay = 1.0f;
 
     private bool playerTurn = true;
 
@@ -26,6 +38,21 @@ public class TurnBasedBattleManager : MonoBehaviour
         {
             player.SetTarget(enemy);
             enemy.SetTarget(player);
+        }
+
+        if (player != null)
+        {
+            if (playerWeapon == null)
+            {
+                playerWeapon = FindAnyObjectByType<AgentWeapon>();
+            }
+
+            SyncWeaponBonus();
+
+            if (playerWeapon != null && playerWeapon.OnWeaponChanged != null)
+            {
+                playerWeapon.OnWeaponChanged.AddListener(HandleWeaponChanged);
+            }
         }
 
         if (meleeButton != null)
@@ -47,6 +74,30 @@ public class TurnBasedBattleManager : MonoBehaviour
         if (battleText != null)
         {
             battleText.text = "Your turn";
+        }
+    }
+
+    private void HandleWeaponChanged(Equiippa arg0)
+    {
+        SyncWeaponBonus();
+    }
+
+    private void SyncWeaponBonus()
+    {
+        if (player == null)
+        {
+            return;
+        }
+
+        int strength = playerWeapon != null ? playerWeapon.WeaponStrength : 0;
+        player.SetBonusDamage(strength);
+    }
+
+    private void OnDestroy()
+    {
+        if (playerWeapon != null && playerWeapon.OnWeaponChanged != null)
+        {
+            playerWeapon.OnWeaponChanged.RemoveListener(HandleWeaponChanged);
         }
     }
 
@@ -102,28 +153,62 @@ public class TurnBasedBattleManager : MonoBehaviour
     {
         Scene currentScene = gameObject.scene;
 
-        if (!enemy.IsAlive)
+        if (enemy != null && !enemy.IsAlive)
         {
+            int goldEarned = 0;
+            bool isBossScene = IsBossEncounterScene(currentScene);
+            
+            if (enemy.WasKilled)
+            {
+                goldEarned = killGoldReward;
+            }
+            else if (enemy.WasCaptured)
+            {
+                goldEarned = captureGoldReward;
+            }
+
+            if (goldEarned > 0 && isBossScene)
+            {
+                goldEarned += bossGoldBonus;
+            }
+
             if (battleText != null)
             {
                 if (enemy.WasKilled)
                 {
-                    battleText.text = "Enemy was killed!";
-                    SceneManager.UnloadSceneAsync(currentScene); // Unload the encounter scene
+                    battleText.text = $"Enemy was killed! +{goldEarned} Gold";
                 }
                 else if (enemy.WasCaptured)
                 {
-                    battleText.text = "Enemy was captured!";
-                    SceneManager.UnloadSceneAsync(currentScene); // Unload the encounter scene
+                    battleText.text = $"Enemy was captured! +{goldEarned} Gold";
                 }
                 else
                 {
                     battleText.text = "Victory!";
-                    SceneManager.UnloadSceneAsync(currentScene);
                 }
             }
+
+            AwardVictoryGold(goldEarned);
+            RestorePlayerStamina();
+            
             playerTurn = false;
             RefreshButtons();
+
+            if (SceneManager.sceneCount > 1 && currentScene.isLoaded)
+            {
+                SceneManager.UnloadSceneAsync(currentScene);
+            }
+
+            else
+            {
+                int fallbackFloor = player != null ? player.GetComponent<PlayerController>()?.FurthestDungeonBuildIndex ?? 11 : 11;
+                if (fallbackFloor <= 0)
+                {
+                    PlayerController pc = FindAnyObjectByType<PlayerController>();
+                    fallbackFloor = pc != null ? pc.FurthestDungeonBuildIndex : 11;
+                }
+                SceneManager.LoadScene(fallbackFloor);
+            }
             return;
         }
 
@@ -132,9 +217,46 @@ public class TurnBasedBattleManager : MonoBehaviour
         StartCoroutine(EnemyTurnRoutine());
     }
 
+    private bool IsBossEncounterScene(Scene encounterScene)
+    {
+        if (!encounterScene.IsValid() || bossSceneBuildIndices == null || bossSceneBuildIndices.Length == 0)
+        {
+            return false;
+        }
+  
+        for (int i = 0; i < bossSceneBuildIndices.Length; i++)
+        {
+            if (encounterScene.buildIndex == bossSceneBuildIndices[i])
+            {
+                return true;
+            }
+        }
+
+        return false;
+    }
+
+    private void AwardVictoryGold(int amount)
+    {
+        if (amount <= 0)
+        {
+            return;
+        }
+
+        Version2.Gold playerGold = FindAnyObjectByType<Version2.Gold>();
+        if (playerGold != null)
+        {
+            playerGold.AddGold(amount);
+        }
+        else
+        {
+            Debug.LogWarning("[TurnBasedBattleManager] Could not find Version2.Gold to award victory gold.", this);
+        }
+    }
+
     private IEnumerator EnemyTurnRoutine()
     {
         int currentBuild = SceneManager.GetActiveScene().buildIndex;
+        Scene currentScene = gameObject.scene;
 
         if (battleText != null)
         {
@@ -145,25 +267,7 @@ public class TurnBasedBattleManager : MonoBehaviour
 
         if (player == null || enemy == null || !player.IsAlive)
         {
-            if (battleText != null)
-            {
-                if (player.WasKilled)
-                {
-                    battleText.text = "You were killed!";
-                    SceneManager.LoadScene("Entrance");
-                }
-
-                else if (player.WasCaptured)
-                {
-                    battleText.text = "You were Burned out!";
-                    SceneManager.LoadScene(currentBuild);
-                }
-                else
-                {
-                    battleText.text = "Defeat";
-                    SceneManager.LoadScene("Entrance");
-                }
-            }
+            yield return StartCoroutine(HandlePlayerDefeated(currentScene, currentBuild));
             yield break;
         }
 
@@ -184,26 +288,9 @@ public class TurnBasedBattleManager : MonoBehaviour
 
         if (!player.IsAlive)
         {
-            if (battleText != null)
-            {
-                if (player.WasKilled)
-                {
-                    battleText.text = "You were killed!";
-                    SceneManager.LoadScene("Entrance");
-                }
-                else if (player.WasCaptured)
-                {
-                    battleText.text = "You were captured!";
-                    SceneManager.LoadScene(currentBuild);
-                }
-                else
-                {
-                    battleText.text = "Defeat";
-                    SceneManager.LoadScene("Entrance");
-                }
-            }
             playerTurn = false;
             RefreshButtons();
+            yield return StartCoroutine(HandlePlayerDefeated(currentScene, currentBuild));
             yield break;
         }
 
@@ -213,6 +300,66 @@ public class TurnBasedBattleManager : MonoBehaviour
             battleText.text = "Your turn";
         }
         RefreshButtons();
+    }
+
+    private IEnumerator HandlePlayerDefeated(Scene currentScene, int currentBuild)
+    {
+        bool killed = player != null && player.WasKilled;
+        bool captured = player != null && player.WasCaptured;
+
+        if (killed)
+        {
+            if (battleText != null)
+            {
+                battleText.text = "You were killed!";
+            }
+
+            yield return new WaitForSeconds(defeatMessageDelay);
+            RestorePlayerHealthAndStaminaOnRespawn();
+            SceneManager.LoadScene("Entrance");
+        }
+        else if (captured)
+        {
+            if (battleText != null)
+            {
+                battleText.text = "You were captured!";
+            }
+
+            yield return new WaitForSeconds(defeatMessageDelay);
+            RestorePlayerHealthAndStaminaOnRespawn();
+            SceneManager.LoadScene(currentBuild);
+        }
+        else
+        {
+            if (battleText != null)
+            {
+                battleText.text = "Defeat";
+            }
+
+            yield return new WaitForSeconds(defeatMessageDelay);
+            RestorePlayerHealthAndStaminaOnRespawn();
+            SceneManager.LoadScene("Entrance");
+        }
+    }
+
+    private void RestorePlayerStamina()
+    {
+        Version2.Stamina playerStamina = FindAnyObjectByType<Version2.Stamina>();
+        if (playerStamina != null)
+        {
+            playerStamina.RestoreFullStamina();
+        }
+    }
+
+    private void RestorePlayerHealthAndStaminaOnRespawn()
+    {
+        Version2.Health playerHealth = FindAnyObjectByType<Version2.Health>();
+        if (playerHealth != null)
+        {
+            playerHealth.RestoreFullHealth();
+        }
+
+        RestorePlayerStamina();
     }
 
     private void RefreshButtons()

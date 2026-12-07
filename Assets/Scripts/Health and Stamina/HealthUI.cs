@@ -1,5 +1,3 @@
-using System;
-using Microsoft.Unity.VisualStudio.Editor;
 using TMPro;
 using UnityEngine;
 using Version2;
@@ -7,7 +5,7 @@ using Version2;
 public class HealthUI : MonoBehaviour
 {
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    [SerializeField] TMP_Text healthText;
+    [SerializeField] private TMP_Text healthText;
     [SerializeField] private Health health;
 
     public void OnEnable()
@@ -15,6 +13,14 @@ public class HealthUI : MonoBehaviour
         if (health != null)
         {
             health.OnHealthChange.AddListener(UpdateHealthUI);
+            UpdateHealthUI(health.CurrentHealth, health.MaxHealth);
+        }
+    }
+
+    private void Start()
+    {
+        if (health != null)
+        {
             UpdateHealthUI(health.CurrentHealth, health.MaxHealth);
         }
     }

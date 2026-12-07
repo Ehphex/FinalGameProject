@@ -340,7 +340,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
   m_UiScaleMode: 0
   m_ReferencePixelsPerUnit: 100
-  m_ScaleFactor: 0.03
+  m_ScaleFactor: 0.1
   m_ReferenceResolution: {x: 800, y: 600}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
@@ -541,6 +541,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3f4f10f275d04432bb85635f42008866, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AttackScript
+  bonusDamage: 0
   isPlayer: 0
   maxMeleeHealth: 30
   maxRangeHealth: 30
@@ -860,6 +861,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3f4f10f275d04432bb85635f42008866, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  bonusDamage: 0
   isPlayer: 1
   maxMeleeHealth: 100
   maxRangeHealth: 80
@@ -988,6 +990,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3f4f10f275d04432bb85635f42008866, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AttackScript
+  bonusDamage: 0
   isPlayer: 1
   maxMeleeHealth: 100
   maxRangeHealth: 100
@@ -1151,7 +1154,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 40
+  m_SortingOrder: 30
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1010301708, guid: c2c66081493614117a56fa579650bb84, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -1353,7 +1356,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 20
+  m_SortingOrder: 30
   m_MaskInteraction: 0
   m_Sprite: {fileID: 1307241295, guid: ff60be4f02b7349ccb18c19548e5d203, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -2473,7 +2476,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 7971.033, y: 2035.5}
+  m_AnchoredPosition: {x: 7971.033, y: -221}
   m_SizeDelta: {x: 2343.64, y: 6091.253}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1323641752
@@ -2763,13 +2766,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 582b1a314c0594763aa7e4b1aadfcb58, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TurnBasedBattleManager
+  playerWeapon: {fileID: 0}
   player: {fileID: 517408871}
   enemy: {fileID: 257056897}
   meleeButton: {fileID: 1331252076}
   rangeButton: {fileID: 1798320726}
   guardButton: {fileID: 1028143235}
+  killGoldReward: 100
+  captureGoldReward: 50
+  bossGoldBonus: 25
+  bossSceneBuildIndices: 
   battleText: {fileID: 1185575989}
   enemyTurnDelay: 1.2
+  defeatMessageDelay: 1
 --- !u!4 &1414456254
 Transform:
   m_ObjectHideFlags: 0
@@ -3584,7 +3593,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -7960.4, y: 1621.7}
+  m_AnchoredPosition: {x: -7960.4, y: -2022}
   m_SizeDelta: {x: 2364.823, y: 6918.856}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1797696806
@@ -3724,7 +3733,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.51721877, y: 0.5}
-  m_AnchoredPosition: {x: -0.023010254, y: -3332.0122}
+  m_AnchoredPosition: {x: -0.022949219, y: -3332.0122}
   m_SizeDelta: {x: 1462.236, y: 1554.172}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1798320724

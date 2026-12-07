@@ -16,6 +16,14 @@ public class StaminaUI : MonoBehaviour
         }
     }
 
+    private void Start()
+    {
+        if (stamina != null)
+        {
+            UpdateStaminaUI(stamina.CurrentStamina, stamina.MaxStamina);
+        }
+    }
+
     public void OnDisable()
     {
         if (stamina != null)

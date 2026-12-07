@@ -10,6 +10,11 @@ public class ItemActionPanel : MonoBehaviour
     {
         GameObject button = Instantiate(buttonPrefab, transform);
         button.GetComponent<Button>().onClick.AddListener(() => onCLickAction());
+        button.GetComponent<Button>().onClick.AddListener(() =>
+        {
+        Debug.Log($"Action button clicked: {name}");
+        onCLickAction?.Invoke();
+        });
         button.GetComponentInChildren<TMPro.TMP_Text>().text = name;
     }
 

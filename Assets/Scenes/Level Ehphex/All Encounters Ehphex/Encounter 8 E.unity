@@ -336,7 +336,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
   m_UiScaleMode: 0
   m_ReferencePixelsPerUnit: 100
-  m_ScaleFactor: 1
+  m_ScaleFactor: 0.5
   m_ReferenceResolution: {x: 800, y: 600}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
@@ -537,6 +537,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3f4f10f275d04432bb85635f42008866, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AttackScript
+  bonusDamage: 0
   isPlayer: 0
   maxMeleeHealth: 500
   maxRangeHealth: 500
@@ -946,6 +947,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3f4f10f275d04432bb85635f42008866, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  bonusDamage: 0
   isPlayer: 1
   maxMeleeHealth: 100
   maxRangeHealth: 80
@@ -1074,6 +1076,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3f4f10f275d04432bb85635f42008866, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AttackScript
+  bonusDamage: 0
   isPlayer: 1
   maxMeleeHealth: 100
   maxRangeHealth: 100
@@ -1439,7 +1442,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 20
+  m_SortingOrder: 30
   m_MaskInteraction: 0
   m_Sprite: {fileID: 1357679819, guid: a2678dbf617b74d7295bcb70bce17ae6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -2571,13 +2574,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 582b1a314c0594763aa7e4b1aadfcb58, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TurnBasedBattleManager
+  playerWeapon: {fileID: 0}
   player: {fileID: 517408871}
   enemy: {fileID: 257056897}
   meleeButton: {fileID: 1331252076}
   rangeButton: {fileID: 1798320726}
   guardButton: {fileID: 1028143235}
+  killGoldReward: 100
+  captureGoldReward: 50
+  bossGoldBonus: 25
+  bossSceneBuildIndices: 0200000003000000040000000500000006000000070000000800000009000000
   battleText: {fileID: 1185575989}
   enemyTurnDelay: 1.2
+  defeatMessageDelay: 1
 --- !u!4 &1414456254
 Transform:
   m_ObjectHideFlags: 0
@@ -3406,7 +3415,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 25
+  m_SortingOrder: 30
   m_MaskInteraction: 0
   m_Sprite: {fileID: 1969754436, guid: 6865b32ec5117428a8c2fbf8d724a07e, type: 3}
   m_Color: {r: 0.4, g: 0.4, b: 0.4, a: 1}

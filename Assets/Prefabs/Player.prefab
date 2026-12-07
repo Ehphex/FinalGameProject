@@ -14,6 +14,13 @@ GameObject:
   - component: {fileID: 8903698099264210427}
   - component: {fileID: 1685034089149108311}
   - component: {fileID: 289251016904209843}
+  - component: {fileID: 4500174732134079375}
+  - component: {fileID: 8441906111689994106}
+  - component: {fileID: -3171294240669100040}
+  - component: {fileID: -6926783334803511518}
+  - component: {fileID: -1322854522731592021}
+  - component: {fileID: -6102837277153983966}
+  - component: {fileID: 6985372956782613637}
   m_Layer: 7
   m_Name: Player
   m_TagString: Player
@@ -31,7 +38,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -2.15, y: 1.48, z: 0}
-  m_LocalScale: {x: 0.29, y: 0.39169845, z: 0.77810574}
+  m_LocalScale: {x: 1.25, y: 1.6883554, z: 3.353904}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
@@ -85,12 +92,12 @@ SpriteRenderer:
   m_SortingLayer: 2
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -449602056, guid: c459bae22d1ad4f9ab5c418c68b4488d, type: 3}
+  m_Sprite: {fileID: -506532136, guid: 08e557c8656174dfab8b334a59450c1b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 0.23, y: 0.35}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -130,17 +137,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0.015147518, y: -0.004364997}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.23, y: 1.42}
-    newSize: {x: 1, y: 1}
+    oldSize: {x: 0.23, y: 0.35}
+    newSize: {x: 0.23, y: 0.35}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 0.21508032, y: 0.31035507}
   m_EdgeRadius: 0
 --- !u!50 &8903698099264210427
 Rigidbody2D:
@@ -181,8 +188,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9582667b353f4574eb7ff594d0e8aab4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
-  spawnPoint: {fileID: 0}
-  movementSpeed: 40
+  spawnObjectName: PlayerSpawn
+  movementSpeed: 100
   canMove: 1
 --- !u!114 &289251016904209843
 MonoBehaviour:
@@ -196,5 +203,217 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4b92649541f4c6a4c98cb937fcedf9ac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InventoryController
-  inventoryUI: {fileID: -4903317885423316884, guid: 61117279d5e8c294c8a6557955992d12, type: 3}
-  inventorySize: 10
+  inventoryUI: {fileID: 0}
+  inventoryData: {fileID: 11400000, guid: 03494c08f293e5440825bc1428c1f7e4, type: 2}
+  dropClip: {fileID: 8300000, guid: e6b5aec2779b9af498975a2631061505, type: 3}
+  audioSource: {fileID: -3171294240669100040}
+  initialItems:
+  - quantity: 3
+    item: {fileID: 11400000, guid: 6439721737e7ff442b037e90c10af4f2, type: 2}
+    itemState: []
+--- !u!114 &4500174732134079375
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6238802216583597907}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2ea9f3c1d135e146bb2577fab0f3dc4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Version2.Health
+  maxHealth: 100
+  currentHealth: {fileID: 11400000, guid: 66331d47d05d8c0449ce389c20c02eb9, type: 2}
+  renderer: {fileID: 1970404885381989602}
+  flashTime: 0.2
+  OnHealthChange:
+    m_PersistentCalls:
+      m_Calls: []
+  OnDied:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &8441906111689994106
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6238802216583597907}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cc4f35da85713143a23dafb8950a643, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Version2.Stamina
+  maxStamina: 100
+  currentStamina: {fileID: 11400000, guid: 8341a875435490c49803ee4f49cd9163, type: 2}
+  OnStaminaChange:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!82 &-3171294240669100040
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6238802216583597907}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!114 &-6926783334803511518
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6238802216583597907}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba835015bf5d65c45b6c53fd93e98cb7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PickupSystem
+  inventoryData: {fileID: 11400000, guid: 03494c08f293e5440825bc1428c1f7e4, type: 2}
+--- !u!114 &-1322854522731592021
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6238802216583597907}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f4f10f275d04432bb85635f42008866, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AttackScript
+  bonusDamage: 0
+  isPlayer: 1
+  maxMeleeHealth: 100
+  maxRangeHealth: 100
+  meleeDamage: 12
+  rangeDamage: 12
+  guardReduction: 0.5
+  enemyTarget: {fileID: 0}
+  meleeHealthSlider: {fileID: 0}
+  rangeHealthSlider: {fileID: 0}
+--- !u!114 &-6102837277153983966
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6238802216583597907}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 60c28b5666cefc64787fc1f401bfb8a2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AgentWeapon
+  weapon: {fileID: 0}
+  inventoryData: {fileID: 11400000, guid: 03494c08f293e5440825bc1428c1f7e4, type: 2}
+  OnWeaponChanged:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &6985372956782613637
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6238802216583597907}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d8cbb759b3406745be6f7122378d980, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Version2.Gold
+  startingGold: 100
+  maxGold: 9999
+  currentGold: {fileID: 0}
+  OnGoldChange:
+    m_PersistentCalls:
+      m_Calls: []

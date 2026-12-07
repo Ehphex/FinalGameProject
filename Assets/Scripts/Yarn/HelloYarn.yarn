@@ -2,8 +2,8 @@ title: Start
 position: -176,-211
 ---
 Hello World!
-
 ===
+
 title: TalkToMerchant
 position: 32,-25
 ---
@@ -13,14 +13,35 @@ Sherry: From potions to daggers, I have it all.
 Sherry: You look like someone who knows their way around a blade.
 Sherry: What say you? Care to look at my wares?
 -> Yes
-    Sherry: Great! Though I am low on potions at the moment.
-    <<declare $num = 0>>
-    <<GetVariable {$num}>>  
+    Sherry: Great! Though I am low on potions at the moment. 
+    Sherry: Just press 'M' to see what I have!
 -> No
     Sherry: Well, I'll be here should you change your mind.
-    <<declare $num1 = 1>>
-    <<GetVariable {$num1}>>  
 ===
+
+title: TalkToMerchant_13_14
+---
+Sherry: Hey! Have You come across anything of value in there yet?
+-> Maybe
+    Sherry: Well don't be a stranger! Name your price and sell it to me.
+-> Not yet
+    Sherry: That's surprising, there's so many rooms in the ruins, there has to something worthwhile.
+===
+
+title: TalkToMerchant_15_16
+---
+Sherry: You want a discount?
+Sherry: Say, if you go give me the item of whatever it is the monsters are protecting...
+Sherry: I'll give you fortune that even the Kingdom can't offer.
+Sherry: Not too bad, right?
+===
+
+title: TalkToMerchant_17_18
+---
+Sherry: Remember our deal?
+Sherry: The offer still stands.
+===
+
 title: Tutorial
 ---
 ???: Boy, am I glad to see you! Better than all the tired and sick faces I've seen too much of.
@@ -29,10 +50,38 @@ title: Tutorial
 ???: Looking at you I can tell you know how to fight, but I'd suggest some practice before you enter.
 ???: How about it?
 -> It wouldn't hurt
-    ???: Great! Just enter the space right net to me to make knock the rust off.
+    ???: Great! There's a dummy on the first floor of the ruins to test your skills.
+    ???: Remember press "shift" to sprint.
+    ???: Press "I" to open and close your inventory.
+    ???: "Left CLick" to select.
+    ???: And "Right CLick" to equip/consume item. Or drop it if its not your fancy.
     Maxey: The name's Maxey by the way.
 -> I think I'll be okay.
-    ???: Don't say I didn't warn you. 
+    ???: Don't say I didn't warn you.
+    Maxey: The name's Maxey by the way. 
+===
+
+title: Tutorial_13_14
+---
+Maxey: Well your a sight for sore eyes.
+Maxey: I'm surprised you survived that long down there.
+Maxey: Make sure you come back often to restock. Don't want to run out of resources down there.
+Maxey: Me and the others might have some information to share, too.
+===
+
+title: Tutorial_15_16
+---
+Maxey: You're in unknown territory now.
+Maxey: The farthest we've ever gotten was to the fourth floor.
+Maxey: I guess the kingdom has some use, if only for their own gain.
+Maxey: They still haven't sent medical aid yet on account of low resources.
+Maxey: The cursed war let's them spout such lies.
+===
+
+title: Tutorial_17_18
+---
+Maxey: Whatever is in there my be world-changing.
+Maxey: Such a congregation of so many terrifying creatures speaks to that truth.
 ===
 
 title: NewDoor
@@ -41,6 +90,7 @@ The exit won't budge!
 The lock looks more... magical than the others.
 Maybe someone at the entrance knows something about this.
 ===
+
 title: guard1
 ---
 Analytical Guard: Hey friend. The name's Fergy.
@@ -56,6 +106,27 @@ Fergy: You plan to enter the ruins?
     Fergy: ...No offence.
 ===
 
+title: guard1_13_14
+---
+Fergy: ...It's been so long since I've had anything good to eat.
+Fergy: So long...
+===
+
+title: guard1_15_16
+---
+Fergy: You're still alive?
+Fergy: Afraid I can't say the same for my buddies.
+Fergy: Most of them gone, and seeing as you're the last help the kingdom can send, I'll be gone soon too.
+===
+title: guard1_16_17
+---
+Fergy: ...
+-> Fergy?
+    You: He's dead.
+-> ...
+    You: He's not breathing...
+===
+
 title: guard2
 ---
 Injured Guard: Really?
@@ -63,8 +134,56 @@ Injured Guard: One person. Is that all the kingdom could send to help us?
 Injured Guard: Is that all we are worth?
 ===
 
+title: guard2_13_14
+---
+Injured Guard: One word of advice to you.
+Injured Guard: Blow that entrance to smithereens, let the creatures rot from the inside.
+-> What's your name
+    Injured Guard: My name doesn't matter.
+    Terrell: ...It's Terrell.
+-> That's quite much
+    Injured Guard: What? You plan on making friends in there?
+===
+
+title: guard2_15_16
+---
+Terrell: I can't believe it.
+Terrell: You actually might reach the bottom.
+Terrell: What does that say about us?
+===
+
+title: guard2_17_18
+---
+Terrell: I would be lying if I didn't say I'm a little bit curious.
+Terrell: What do you think is at the bottom? Gold? Diamonds?
+===
+
 title: guard3
 ---
 Frightened Guard: Those creatures...
-Frightened Guard: Don't let them out! Just seal the door and pay them no mind!
+Frightened Guard: If you're able to tame or capture any of them, be sure to talk to me.
+Animal Whisperer: I'm an animal whisperer of sorts.
+===
+
+title: guard3_15_16
+---
+Animal Whisperer: Have you taken a liking to these animals, friend?
+-> Of course!
+    Animal Whisperer: No doubt. They are quite the majestic creatures, aren't they?
+-> Not really
+    Animal Whisperer: Well, I, for one, am stunned by them.
+===
+
+title: guard3_13_14
+---
+Animal Whisperer: This is astonishing.
+Animal Whisperer: These animals in the ruins have never been documented!
+Animal Whisperer: They are completely new species to us!
+===
+
+title: guard3_17_18
+---
+Animal Whisperer: Whatever item they are protecting down there must be special.
+Animal Whisperer: Let me say this, don't let that merchant girl near it.
+Animal Whisperer: Creatures like this must be protected.
 ===

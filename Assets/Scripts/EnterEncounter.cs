@@ -22,14 +22,32 @@ public class EnterEncounter : MonoBehaviour
 
             if (myTag == "random")
             {
-                int randNumber = UnityEngine.Random.Range(10, 13);
+                int randNumber = UnityEngine.Random.Range(19, 22);
+                Debug.Log("Got "  + randNumber);
                 SceneManager.LoadScene(randNumber, LoadSceneMode.Additive);
                 Destroy(gameObject); 
             }
 
             if (myTag == "random2")
             {
-                int randNumber = UnityEngine.Random.Range(14, 17);
+                int randNumber = UnityEngine.Random.Range(23, 26);
+                Debug.Log("Got "  + randNumber);
+                SceneManager.LoadScene(randNumber, LoadSceneMode.Additive);
+                Destroy(gameObject); 
+            }
+
+            if (myTag == "random3")
+            {
+                int randNumber = UnityEngine.Random.Range(27, 30);
+                Debug.Log("Got "  + randNumber);
+                SceneManager.LoadScene(randNumber, LoadSceneMode.Additive);
+                Destroy(gameObject); 
+            }
+
+            if (myTag == "random4")
+            {
+                int randNumber = UnityEngine.Random.Range(31, 34);
+                Debug.Log("Got "  + randNumber);
                 SceneManager.LoadScene(randNumber, LoadSceneMode.Additive);
                 Destroy(gameObject); 
             }

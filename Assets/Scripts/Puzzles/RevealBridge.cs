@@ -27,6 +27,7 @@ public class RevealBridge : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
+           spriteRenderer.sprite = pressedSprite;
            bridge.SetActive(true);
            Destroy(wall);
         }     

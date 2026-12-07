@@ -18,9 +18,18 @@ namespace Version2
         public int MaxStamina => maxStamina;
         public int CurrentStamina => (int)currentStamina.Value;
 
+        private static bool hasInitializedSession = false;
+        private void Awake()
+        {
+            if (currentStamina != null && !hasInitializedSession)
+            {
+                currentStamina.Value = maxStamina;
+                hasInitializedSession = true;
+            }
+        }
+
         private void Start()
         {
-            currentStamina.Value = 5;
             OnStaminaChange?.Invoke(CurrentStamina, maxStamina);
         }
 
@@ -39,6 +48,16 @@ namespace Version2
             if (amount <= 0) return;
 
             currentStamina.Value = Mathf.Min(currentStamina.Value + amount, maxStamina);
+            OnStaminaChange?.Invoke(CurrentStamina, maxStamina);
+        }
+
+        public void RestoreFullStamina()
+        {
+            if (currentStamina != null)
+            {
+                currentStamina.Value = maxStamina;
+            }
+
             OnStaminaChange?.Invoke(CurrentStamina, maxStamina);
         }
     }

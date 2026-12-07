@@ -1,37 +1,42 @@
-using Unity.VisualScripting;
 using UnityEngine;
 
 public class FollowPlayer : MonoBehaviour
 {
     [SerializeField] private float speed = 1.5f;
-
     [SerializeField] private GameObject player;
-
 
     public bool isCollected = false;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    private void Update()
     {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        if (isCollected == true)
+        if (!isCollected)
         {
-            transform.position = Vector2.MoveTowards(transform.position, player.transform.position, speed * Time.deltaTime);
+            return;
         }
+
+        if (player == null)
+        {
+            player = GameObject.FindWithTag("Player");
+        }
+
+        if (player == null)
+        {
+            return;
+        }
+
+        transform.position = Vector2.MoveTowards(
+            transform.position,
+            player.transform.position,
+            speed * Time.deltaTime
+        );
     }
 
     private void OnTriggerEnter2D(Collider2D other)
     {
         if (other.CompareTag("Player"))
         {
-            // Go to next floor
+            player = other.gameObject;
             isCollected = true;
         }
     }
 }
-

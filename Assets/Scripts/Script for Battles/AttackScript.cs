@@ -1,5 +1,7 @@
+using System;
 using UnityEngine;
 using UnityEngine.UI;
+using Version2;
 
 public class AttackScript : MonoBehaviour
 {
@@ -9,14 +11,24 @@ public class AttackScript : MonoBehaviour
         Ranged
     }
 
+    [Header("Equipment Bonus")]
+    [SerializeField] private int bonusDamage = 0;
+
+    public int BonusDamage => bonusDamage;
+
+    public void SetBonusDamage(int amount)
+    {
+        bonusDamage = Mathf.Max(0, amount);
+    }
+
     [Header("Combat Setup")]
     [SerializeField] private bool isPlayer = true;
     [SerializeField] private int maxMeleeHealth = 100;
-    [SerializeField] private int maxRangeHealth = 80;
+    [SerializeField] private int maxRangeHealth = 100;
     [SerializeField] private int meleeDamage = 12;
-    [SerializeField] private int rangeDamage = 10;
+    [SerializeField] private int rangeDamage = 12;
     [SerializeField] private float guardReduction = 0.5f;
-
+    
     [Header("Targeting")]
     [SerializeField] private AttackScript enemyTarget;
 
@@ -24,13 +36,14 @@ public class AttackScript : MonoBehaviour
     [SerializeField] private Slider meleeHealthSlider;
     [SerializeField] private Slider rangeHealthSlider;
 
+    private Health linkedHealth;
+    private Stamina linkedStamina;
     private int currentMeleeHealth;
     private int currentRangeHealth;
     private bool isAlive = true;
     private bool guarding;
     private bool wasKilled;
     private bool wasCaptured;
-
     public bool IsPlayer => isPlayer;
     public bool IsAlive => isAlive;
     public bool WasKilled => wasKilled;
@@ -39,6 +52,114 @@ public class AttackScript : MonoBehaviour
     private void Awake()
     {
         ResetCombatStats();
+    }
+
+    private void Start()
+    {
+        if (isPlayer)
+        {
+            BindToPersistentHealth();
+            BindToPersistentStamina();
+        }
+    }
+
+    private void OnDestroy()
+    {
+        if (linkedHealth != null)
+        {
+            linkedHealth.OnHealthChange.RemoveListener(HandlePersistentHealthChanged);
+        }
+
+        if (linkedStamina != null)
+        {
+            linkedStamina.OnStaminaChange.RemoveListener(HandlePersistentStaminaChanged);
+        }
+    }
+
+    private void BindToPersistentStamina()
+    {
+        if (linkedStamina != null)
+        {
+            linkedStamina.OnStaminaChange.RemoveListener(HandlePersistentStaminaChanged);
+        }
+
+        GameObject playerObj = GameObject.FindWithTag("Player");
+        if (playerObj != null)
+        {
+            linkedStamina = playerObj.GetComponentInChildren<Stamina>();
+        }
+
+        if (linkedStamina == null)
+        {
+            linkedStamina = FindAnyObjectByType<Stamina>();
+        }
+
+        if (linkedStamina != null)
+        {
+            linkedStamina.OnStaminaChange.AddListener(HandlePersistentStaminaChanged);
+            HandlePersistentStaminaChanged(linkedStamina.CurrentStamina, linkedStamina.MaxStamina);
+        }
+        else
+        {
+            Debug.LogWarning($"[AttackScript] Could not find persistent Stamina for {gameObject.name}.", this);
+        }
+    }
+
+    private void HandlePersistentStaminaChanged(int current, int max)
+    {
+        maxRangeHealth = max;
+        currentRangeHealth = Mathf.Clamp(current, 0, maxRangeHealth);
+
+        if (currentMeleeHealth > 0 && currentRangeHealth > 0 && !wasKilled && !wasCaptured)
+        {
+            isAlive = true;
+        }
+
+        RefreshHealthUI();   
+    }
+
+    private void BindToPersistentHealth()
+    {
+
+        if (linkedHealth != null)
+        {
+            linkedHealth.OnHealthChange.RemoveListener(HandlePersistentHealthChanged);
+        }
+
+        GameObject playerObj = GameObject.FindWithTag("Player");
+        if (playerObj != null)
+        {
+            linkedHealth = playerObj.GetComponentInChildren<Health>();
+        }
+
+        if (linkedHealth == null)
+        {
+            linkedHealth = FindAnyObjectByType<Health>();
+        }
+
+        if (linkedHealth != null)
+        {
+           linkedHealth.OnHealthChange.AddListener(HandlePersistentHealthChanged);
+           HandlePersistentHealthChanged(linkedHealth.CurrentHealth, linkedHealth.MaxHealth);
+        }
+
+        else
+        {
+            Debug.LogWarning($"[AttackScript] Could not find persistent Health for {gameObject.name}.", this);
+        }
+    }
+
+    private void HandlePersistentHealthChanged(int current, int max)
+    {
+        maxMeleeHealth = max;
+        currentMeleeHealth = Mathf.Clamp(current, 0, maxMeleeHealth);
+
+        if (currentMeleeHealth > 0 && currentRangeHealth > 0 && !wasKilled && !wasCaptured)
+        {
+            isAlive = true;
+        }
+
+        RefreshHealthUI();
     }
 
     public void ResetCombatStats()
@@ -69,8 +190,10 @@ public class AttackScript : MonoBehaviour
             return;
         }
 
-        enemyTarget.TakeDamage(AttackType.Melee, meleeDamage, this);
-        Debug.Log(gameObject.name + " uses Melee attack for " + meleeDamage + " damage.");
+        int totalDamage = meleeDamage + (isPlayer ? bonusDamage : 0);
+        enemyTarget.TakeDamage(AttackType.Melee, totalDamage, this);
+        Debug.Log(gameObject.name + " uses Melee attack for " + totalDamage +
+        " damage (base " + meleeDamage + " + bonus " + (isPlayer ? bonusDamage : 0) + ").");
     }
 
     public void UseRangedAttack()
@@ -80,8 +203,10 @@ public class AttackScript : MonoBehaviour
             return;
         }
 
-        enemyTarget.TakeDamage(AttackType.Ranged, rangeDamage, this);
-        Debug.Log(gameObject.name + " uses Range attack for " + rangeDamage + " damage.");
+        int totalDamage = rangeDamage + (isPlayer ? bonusDamage : 0);
+        enemyTarget.TakeDamage(AttackType.Ranged, totalDamage, this);
+        Debug.Log(gameObject.name + " uses Range attack for " + totalDamage +
+        " damage (base " + rangeDamage + " + bonus " + (isPlayer ? bonusDamage : 0) + ").");
     }
 
     public void Guard()
@@ -98,6 +223,7 @@ public class AttackScript : MonoBehaviour
         }
 
         int finalAmount = amount;
+
         if (guarding)
         {
             finalAmount = Mathf.RoundToInt(amount * (1f - guardReduction));
@@ -106,11 +232,21 @@ public class AttackScript : MonoBehaviour
 
         if (type == AttackType.Melee)
         {
-            currentMeleeHealth = Mathf.Clamp(currentMeleeHealth - finalAmount, 0, maxMeleeHealth);
-            Debug.Log(gameObject.name + " melee health = " + currentMeleeHealth + "/" + maxMeleeHealth + " after " + amount + " damage.");
 
-            if (currentMeleeHealth <= 0)
+            // Push damage back to Version2.Health so FieldSO and HealthUI update
+            if (isPlayer && linkedHealth != null)
             {
+                linkedHealth.Reduce(finalAmount);
+                currentMeleeHealth = Mathf.Clamp(linkedHealth.CurrentHealth, 0, maxMeleeHealth);
+            }
+            else
+            {
+                currentMeleeHealth = Mathf.Clamp(currentMeleeHealth - finalAmount, 0, maxMeleeHealth);
+            }
+
+            if (currentMeleeHealth <= 0 || (isPlayer && linkedHealth != null && linkedHealth.IsDead))
+            {
+                currentMeleeHealth = 0;
                 wasKilled = true;
                 wasCaptured = false;
                 isAlive = false;
@@ -119,11 +255,21 @@ public class AttackScript : MonoBehaviour
         }
         else
         {
-            currentRangeHealth = Mathf.Clamp(currentRangeHealth - finalAmount, 0, maxRangeHealth);
-            Debug.Log(gameObject.name + " range health = " + currentRangeHealth + "/" + maxRangeHealth + " after " + amount + " damage.");
+            if (isPlayer && linkedStamina != null)
+            {
+                linkedStamina.Reduce(finalAmount);
+                currentRangeHealth = Mathf.Clamp(linkedStamina.CurrentStamina, 0, maxRangeHealth);
+            }
+            else
+            {
+                currentRangeHealth = Mathf.Clamp(currentRangeHealth - finalAmount, 0, maxRangeHealth);
+            }
+
+            Debug.Log(gameObject.name + " range health/stamina = " + currentRangeHealth + "/" + maxRangeHealth + " after " + amount + " damage.");
 
             if (currentRangeHealth <= 0)
             {
+                currentRangeHealth = 0;
                 wasCaptured = true;
                 wasKilled = false;
                 isAlive = false;
