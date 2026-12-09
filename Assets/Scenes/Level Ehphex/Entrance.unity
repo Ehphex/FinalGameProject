@@ -25871,6 +25871,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6238802216583597907, guid: 92780c305bef1b34c9d48c591f8c0801, type: 3}
       insertIndex: -1
       addedObject: {fileID: 386371955040224898}
+    - targetCorrespondingSourceObject: {fileID: 6238802216583597907, guid: 92780c305bef1b34c9d48c591f8c0801, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 386371955040224907}
   m_SourcePrefab: {fileID: 100100000, guid: 92780c305bef1b34c9d48c591f8c0801, type: 3}
 --- !u!1 &386371955040224874 stripped
 GameObject:
@@ -25937,6 +25940,28 @@ MonoBehaviour:
   inventoryData: {fileID: 11400000, guid: 03494c08f293e5440825bc1428c1f7e4, type: 2}
   playerGold: {fileID: 386371955040224897}
   shopPanel: {fileID: 1467929870}
+--- !u!95 &386371955040224907
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 386371955040224874}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 0}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1001 &799654306693966137
 PrefabInstance:
   m_ObjectHideFlags: 0
