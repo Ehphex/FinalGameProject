@@ -12,21 +12,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9d9d9ead3bde9a3428a055bf727f9fbc, type: 3}
   m_Name: AssetStoreRecomendationData
   m_EditorClassIdentifier: AssetStoreRecomendation.Editor::AssetStoreRecomendation.AssetStoreRecomendationData
-  showOnStartup: 1
+  showOnStartup: 0
   autoAdvanceSeconds: 6
   products:
   - title: PixelFolk Hairstyles Vol. 1 (20 hairs)
-    description: 20 pixel-art hairstyles for PixelFolk characters. Drop-in add-on for the character generator.
+    description: 20 pixel-art hairstyles for PixelFolk characters. Drop-in add-on
+      for the character generator.
     assetStoreUrl: https://assetstore.unity.com/packages/2d/characters/pixelfolk-hairstyles-vol-1-20-hairs-432396
     youtubeUrl: https://www.youtube.com/watch?v=9CNcBFKytFE
     videoFileUrl: 
   - title: PixelFolk Hats Vol. 1 (20 hats)
-    description: 20 pixel-art hats for PixelFolk characters. Mix and match with hairstyles and outfits.
+    description: 20 pixel-art hats for PixelFolk characters. Mix and match with hairstyles
+      and outfits.
     assetStoreUrl: https://assetstore.unity.com/packages/2d/characters/pixelfolk-hats-vol-1-20-hats-431978
     youtubeUrl: https://www.youtube.com/watch?v=oW5UYeXviY4
     videoFileUrl: 
   - title: Top-Down Rogue-Like Engine
-    description: 'A ready-made engine for top-down rogue-like games: weapons, enemies, loot and more.'
+    description: 'A ready-made engine for top-down rogue-like games: weapons, enemies,
+      loot and more.'
     assetStoreUrl: https://assetstore.unity.com/packages/templates/systems/top-down-rogue-like-engine-350944
     youtubeUrl: https://www.youtube.com/watch?v=-F3ceibf2Ms
     videoFileUrl: 
