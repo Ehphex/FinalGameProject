@@ -17,6 +17,8 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private int hazardDamage = 5;
     [SerializeField] private Version2.Health playerHealth;
 
+    public Animator animator;
+
     private bool IsShopOpen()
     {
         if (shopController == null || !shopController.isActiveAndEnabled)
@@ -171,6 +173,9 @@ public class PlayerController : MonoBehaviour
             moveInput.Normalize();
         }
         rb.linearVelocity = moveInput * (movementSpeed * sprintMultiplier);
+
+        animator.SetFloat("Speed",moveInput.magnitude);
+    
 
         // Flip the player's sprite based on the horizontal movement direction
           if (moveX < 0f)
